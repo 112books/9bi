@@ -13,6 +13,11 @@ servir amb els **relés públics** de la comunitat o autoallotjar-lo.
 - **Instal·lat**: al Mac del col·lectiu, versió **1.4.9** (`/Applications/RustDesk.app`, comprovat el 2026-11-15).
 - **A Windows**: el company descarrega el `.exe` de `https://rustdesk.com`; la versió **portable** no s'instal·la. Si Windows mostra l'avís de SmartScreen: *Més informació → Executa igualment*.
 
+**Guia pública per a editors**: `https://9barrisimatge.org/guia/crear-compte/`, secció
+«Si necessites ajuda per començar: connexió remota» — descàrrega des de
+`https://rustdesk.com/download` i instal·lació a macOS i Linux (paquets `.dmg`,
+`.deb`, `.rpm`, AppImage i Flatpak).
+
 ## Com es fa una sessió
 
 1. La persona que necessita ajuda obre RustDesk i passa el seu **ID de 9 xifres** i la **contrasenya temporal**.

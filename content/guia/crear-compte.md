@@ -34,3 +34,37 @@ Notes de seguretat:
 
 Si no tens cap compte de GitHub i no saps com crear-lo, demana ajuda a l'administració del col·lectiu.
 {.guide-note}
+
+## Si necessites ajuda per començar: connexió remota
+
+Si és el teu primer cop i vols que algú del col·lectiu t'acompanyi (veure la teva pantalla i, si cal, fer els primers clics), fem servir **RustDesk**, un programa lliure de control remot. Instal·la'l abans de la sessió: així no perdem temps.
+
+Descarrega'l sempre de la pàgina oficial: **https://rustdesk.com/download**. Tria el paquet segons el sistema i l'arquitectura (els Mac amb xip d'Apple necessiten el paquet **aarch64**; els PC normals, **x86_64**).
+
+### macOS
+
+1. Baixa el fitxer **`.dmg`** i obre'l.
+2. Arrossega **RustDesk** a la carpeta **Aplicacions**.
+3. Obre'l. Si macOS diu que no es pot executar, ves a **Ajustos del Sistema → Privadesa i seguretat** i fes clic a **«Obre igualment»**.
+4. Perquè et puguem veure la pantalla, concedeix-li **Gravació de pantalla** a **Ajustos del Sistema → Privadesa i seguretat**; perquè et puguem clicar, afegeix-hi també **Accessibilitat**. Tanca i torna a obrir RustDesk després de donar els permisos.
+
+### Linux
+
+1. Baixa el paquet de la teva distribució:
+   - **Debian, Ubuntu, Linux Mint…** → `.deb`
+   - **Fedora, openSUSE…** → `.rpm`
+   - **Qualsevol distribució** → `.AppImage`, que no s'instal·la
+2. Instal·la'l:
+   - `.deb`: doble clic, o al terminal `sudo apt install ./rustdesk-*.deb`
+   - `.rpm`: doble clic, o `sudo dnf install ./rustdesk-*.rpm`
+   - `.AppImage`: fes-lo executable (botó dret → Propietats → Permet executar) i obre'l
+3. Si tens Flatpak, també el trobaràs a Flathub: `flatpak install flathub com.rustdesk.RustDesk`
+
+### Com fem la sessió
+
+1. Obre RustDesk i passa'ns el teu **ID** (9 xifres) i la **contrasenya temporal**. Millor per correu, telèfon o el grup privat: no els publiquis en canals oberts.
+2. Tu acceptes la connexió i veus a la pantalla tot el que fa qui t'ajuda.
+3. En acabar, tanquem la sessió. La contrasenya és temporal: no activem mai l'accés desatès.
+
+No gravem la pantalla ni enviem captures amb dades de tercers.
+{.guide-note}
