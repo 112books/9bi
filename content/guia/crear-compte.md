@@ -41,6 +41,12 @@ Si és el teu primer cop i vols que algú del col·lectiu t'acompanyi (veure la 
 
 Descarrega'l sempre de la pàgina oficial: **https://rustdesk.com/download**. Tria el paquet segons el sistema i l'arquitectura (els Mac amb xip d'Apple necessiten el paquet **aarch64**; els PC normals, **x86_64**).
 
+### Windows
+
+1. Baixa el fitxer **`.exe`** i obre'l (també hi ha una versió **portable**, que funciona sense instal·lar res).
+2. Si en obrir-lo surt l'avís del Windows SmartScreen, fes clic a **Més informació → Executa igualment**.
+3. Segueix l'assistent d'instal·lació i, si et demana permís d'administrador, accepta'l.
+
 ### macOS
 
 1. Baixa el fitxer **`.dmg`** i obre'l.
