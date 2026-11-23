@@ -3,7 +3,7 @@
 Notes detallades de les sessions de treball, des del 2026-09-17.
 Per a l'estat actual i la configuració del projecte, vegeu [`CLAUDE.md`](../CLAUDE.md).
 
-## Sessió 2026-11-23 — Sincronització i les fites passades del concurs en blanc i negre
+## Sessió 2026-11-23 — Sincronització, concurs en blanc i negre i guia d'instal·lació de RustDesk
 
 - **Punt de partida**: `main` anava **27 commits enrere** de GitHub (`d7de326bc` → `e576b682e`, fast-forward net). El remot `codeberg` del repo vell ja no existeix (*Forgejo: Cannot find repository*); la producció és `origin` → `112books/9bi`. Recompte: 3.021 posts.
 - **`/concurs/` — el calendari reflecteix l'estat del concurs** (commit `d3fdc9141`): cada `<li class="concurs-step">` porta `data-date`; un script al peu compara cada data amb la d'avui i afegeix `is-past`, i el CSS posa en escala de grisos **tot el pas** (calendari + etiqueta). Abans de tocar res es va consultar l'abast (tot el pas, no només la data) i el mecanisme (JS al navegador, no build de Hugo). Amb el 23/11 queden en B/N el **25 set** i el **20 nov**; la resta (1, 18 i 30 des.) segueixen en color, i s'actualitza sol entre builds.
