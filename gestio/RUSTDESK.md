@@ -10,13 +10,13 @@
 Windows, macOS i Linux, amb client i servidor al mateix paquet. Es pot fer
 servir amb els **relés públics** de la comunitat o autoallotjar-lo.
 
-- **Instal·lat**: al Mac del col·lectiu, versió **1.4.9** (`/Applications/RustDesk.app`, comprovat el 2026-11-15).
+- **Instal·lat**: al Mac del col·lectiu, versió **1.5.3** (`/Applications/RustDesk.app`, comprovat el 2026-11-23), que és l'última publicada. S'havia instal·lat la 1.4.9 el 15/11 i s'ha actualitzat sola.
 - **A Windows**: el company descarrega el `.exe` de `https://rustdesk.com`; la versió **portable** no s'instal·la. Si Windows mostra l'avís de SmartScreen: *Més informació → Executa igualment*.
 
 **Guia pública per a editors**: `https://9barrisimatge.org/guia/crear-compte/`, secció
 «Si necessites ajuda per començar: connexió remota» — descàrrega des de
-`https://rustdesk.com/download` i instal·lació a macOS i Linux (paquets `.dmg`,
-`.deb`, `.rpm`, AppImage i Flatpak).
+`https://rustdesk.com/download` i instal·lació a Windows (`.exe`), macOS (`.dmg`) i
+Linux (`.deb`, `.rpm`, AppImage i Flatpak).
 
 ## Com es fa una sessió
 
@@ -48,5 +48,5 @@ servir amb els **relés públics** de la comunitat o autoallotjar-lo.
 
 ## Manteniment
 
-- Si es fa servir sovint, val la pena revisar la versió del client (RustDesk publica versions noves sovint) i, si algun dia hi ha servidor propi, canviar els relés.
+- RustDesk publica versions noves sovint i el client s'actualitza sol. **Comprovat el 2026-11-23**: l'última és la 1.5.3 i és la que hi ha instal·lada al Mac. Si algun dia hi ha servidor propi, caldrà canviar els relés.
 - Aquest document és intern però viu al repositori públic: **no hi ha d'haver mai** IDs, contrasenyes ni dades de persones.
