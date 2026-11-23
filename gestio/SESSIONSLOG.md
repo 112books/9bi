@@ -3,6 +3,16 @@
 Notes detallades de les sessions de treball, des del 2026-09-17.
 Per a l'estat actual i la configuració del projecte, vegeu [`CLAUDE.md`](../CLAUDE.md).
 
+## Sessió 2026-11-23 — Sincronització i les fites passades del concurs en blanc i negre
+
+- **Punt de partida**: `main` anava **27 commits enrere** de GitHub (`d7de326bc` → `e576b682e`, fast-forward net). El remot `codeberg` del repo vell ja no existeix (*Forgejo: Cannot find repository*); la producció és `origin` → `112books/9bi`. Recompte: 3.021 posts.
+- **`/concurs/` — el calendari reflecteix l'estat del concurs** (commit `d3fdc9141`): cada `<li class="concurs-step">` porta `data-date`; un script al peu compara cada data amb la d'avui i afegeix `is-past`, i el CSS posa en escala de grisos **tot el pas** (calendari + etiqueta). Abans de tocar res es va consultar l'abast (tot el pas, no només la data) i el mecanisme (JS al navegador, no build de Hugo). Amb el 23/11 queden en B/N el **25 set** i el **20 nov**; la resta (1, 18 i 30 des.) segueixen en color, i s'actualitza sol entre builds.
+- **Verificació**: `hugo --minify` net; al build, els 5 `data-date`, el script i la regla CSS minificats; **en viu**, els 5 `data-date` i `.concurs-step.is-past{filter:grayscale(1)}` al stylesheet desplegat.
+- **Suport remot**: recordatori de **RustDesk** (`gestio/RUSTDESK.md`) a petició de l'usuari; sense canvis de fitxers.
+- **Tasques**: cap tasca de la llista tancada. Registre horari a `.taques/2026-11-23.md`.
+
+---
+
 ## Sessió 2026-11-15 — Alta del primer editor, filtre per autor de cada editor i miniatures automàtiques
 
 - **Punt de partida**: `main` 8 commits enrere de `github/main`; fast-forward i, durant la sessió, 4 commits més del CMS (l'editor nou publicava en directe). Recompte: 3.021 posts.
