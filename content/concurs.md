@@ -31,23 +31,23 @@ Josep Antón Cordoncillo<br>
 de 9 Barris Imatge
 </h2>
 <ol class="concurs-timeline">
-<li class="concurs-step">
+<li class="concurs-step" data-date="2026-09-25">
 <a class="cal-link" href="https://www.google.com/calendar/render?action=TEMPLATE&text=Inici+del+36%C3%A8+Concurs+Cordoncillo+2026&dates=20260925%2F20260926&location=Casal+de+Barri+de+Prosperitat%2C+Barcelona" target="_blank" rel="noopener" data-tip="+ Calendari"><span class="cal"><span class="cal-month">Set</span><span class="cal-day">25</span></span></a>
 <span class="cal-label">Inici del concurs</span>
 </li>
-<li class="concurs-step">
+<li class="concurs-step" data-date="2026-11-20">
 <a class="cal-link" href="https://www.google.com/calendar/render?action=TEMPLATE&text=Data+l%C3%ADmit+%C2%B7+Concurs+Cordoncillo+2026&dates=20261120%2F20261121&location=Casal+de+Barri+de+Prosperitat%2C+Barcelona" target="_blank" rel="noopener" data-tip="+ Calendari"><span class="cal"><span class="cal-month">Nov</span><span class="cal-day">20</span></span></a>
 <span class="cal-label">Data límit de presentació</span>
 </li>
-<li class="concurs-step">
+<li class="concurs-step" data-date="2026-12-01">
 <a class="cal-link" href="https://www.google.com/calendar/render?action=TEMPLATE&text=Exposici%C3%B3+fotogr%C3%A0fica+%C2%B7+Concurs+Cordoncillo+2026&dates=20261201%2F20261231&location=Casal+de+Barri+de+Prosperitat%2C+Barcelona" target="_blank" rel="noopener" data-tip="+ Calendari"><span class="cal"><span class="cal-month">Des</span><span class="cal-day">01</span></span></a>
 <span class="cal-label">Inici de l'exposició</span>
 </li>
-<li class="concurs-step">
+<li class="concurs-step" data-date="2026-12-18">
 <a class="cal-link" href="https://www.google.com/calendar/render?action=TEMPLATE&text=Lliurament+de+premis+%C2%B7+Concurs+Cordoncillo+2026&dates=20261218T180000Z%2F20261218T210000Z&location=Casal+de+Barri+de+Prosperitat%2C+Barcelona" target="_blank" rel="noopener" data-tip="+ Calendari"><span class="cal"><span class="cal-month">Des</span><span class="cal-day">18</span></span></a>
 <span class="cal-label">Lliurament de premis + concert</span>
 </li>
-<li class="concurs-step">
+<li class="concurs-step" data-date="2026-12-30">
 <a class="cal-link" href="https://www.google.com/calendar/render?action=TEMPLATE&text=Fi+de+l%27exposici%C3%B3+%C2%B7+Concurs+Cordoncillo+2026&dates=20261230%2F20261231&location=Casal+de+Barri+de+Prosperitat%2C+Barcelona" target="_blank" rel="noopener" data-tip="+ Calendari"><span class="cal"><span class="cal-month">Des</span><span class="cal-day">30</span></span></a>
 <span class="cal-label">Fi de l'exposició</span>
 </li>

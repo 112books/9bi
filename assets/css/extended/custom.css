@@ -1322,6 +1322,9 @@ h1, h2, h3, h4, h5, h6 {
   text-align: center;
   padding: 0 0.2rem;
 }
+.concurs-step.is-past {
+  filter: grayscale(1);
+}
 .concurs-step::before {
   content: "";
   position: absolute;
