@@ -143,17 +143,17 @@ de 9 Barris Imatge
 <section class="concurs-view concurs-vot" id="concurs-vot">
 <h2>El vot del públic</h2>
 <p>Dins del concurs hi ha un <strong>premi especial del públic</strong>: una distinció que no decideix el jurat, sinó que es lliura directament a la fotografia que rebi més vots de les persones que visiten l'exposició.</p>
-<p>En aquesta edició, des de 9 Barris Imatge <strong>intentarem implementar un sistema digital de votació</strong>, transparent i segur, per evitar possibles fraus que en alguna ocasió hem sospitat.</p>
-<h3>Com funcionarà</h3>
+<p>En aquesta edició el vot del públic es fa amb un <strong>sistema digital de votació</strong>, transparent i segur, per evitar possibles fraus que en alguna ocasió hem sospitat.</p>
+<h3>Com funciona</h3>
 <ul>
-<li>Per votar caldrà <strong>anar al Casal de Barri de Prosperitat</strong> durant els dies d'exposició.</li>
-<li>A l'exposició hi haurà un <strong>únic codi QR</strong>, ben visible, per escanejar amb la càmera del mòbil.</li>
+<li>Per votar cal <strong>anar al Casal de Barri de Prosperitat</strong> durant els dies d'exposició.</li>
+<li>A l'exposició hi ha un <strong>únic codi QR</strong>, ben visible, per escanejar amb la càmera del mòbil.</li>
 <li>Cada fotografia exposada portarà <strong>el seu número</strong> ben visible al costat de l'obra.</li>
-<li>En obrir-se la pàgina del QR, caldrà <strong>indicar el número de la fotografia</strong> que es vol votar.</li>
+<li>En obrir-se la pàgina del QR, cal <strong>indicar el número de la fotografia</strong> que es vol votar.</li>
 <li>El sistema guarda els vots de forma <strong>anònima</strong> i, des del mateix dispositiu, només permet <strong>un vot per obra</strong>, per garantir la transparència en el recompte.</li>
 </ul>
 <h3>Premi del públic</h3>
-<p>El premi del públic serà de <strong>100 €</strong>, amb la votació oberta durant l'exposició de desembre de 2026. La fotografia més votada el recollirà al lliurament de premis del <strong>18 de desembre</strong>.</p>
+<p>El premi del públic serà de <strong>100 €</strong>, amb la votació oberta de l'1 al 15 de desembre de 2026. La fotografia més votada el recollirà al lliurament de premis del <strong>18 de desembre</strong>.</p>
 <p class="concurs-print-link"><a href="{{< rel "/concurs/votacio/" >}}">Cartell amb el codi QR per a l'exposició</a></p>
 </section>
 <section class="concurs-view concurs-guanyadors" id="concurs-guanyadors">
