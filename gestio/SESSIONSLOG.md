@@ -3,6 +3,19 @@
 Notes detallades de les sessions de treball, des del 2026-09-17.
 Per a l'estat actual i la configuració del projecte, vegeu [`CLAUDE.md`](../CLAUDE.md).
 
+## Sessió 2026-11-30 — La votació del 36è concurs s'obre amb numeració provisional
+
+- **Punt de partida**: `main` 6 commits enrere de `github/main` (sessió del 23/11); fast-forward net. Recompte: **3.021 posts** i **24 fitxes de membre** (12 actius, 12 antics).
+- **Estat del servei de votació** (revisat per SSH): `vots-cordoncillo` en marxa (`/health` 200), edició armada **1/12 00:00 → 15/12 23:59:59**, `mode_geo = hard` (500 m), `vot_limit = 1`, watchdog al cron cada 5 min i TLS fins al 27/12. La BBDD tenia **0 vots** i les **100 obres de prova**. La votació s'obre sola per dates (`edition_open()`) i les obres només es carreguen en crear la BBDD: per canviar-les cal esborrar `data.db`.
+- **Full per a en Ru** (`drafts/36e-concurs-2026-llista-obres.xls`, amb `.xlsx` i el `.fods` font): columnes **Número** i **Títol**, 100 files numerades i cap columna d'autor (l'autor va a la llista d'en Ru). Comprovat exportant-lo a CSV i passant-lo per `modules/votacio/tools/obres.py`.
+- **Cartell QR** (`drafts/cartell-votacio-2026-A4.pdf`): una sola pàgina A4 (escala 0,95), text sencer i **QR verificat per descodificació** → `https://vots-cordoncillo.linuxbcn.com/v/cordoncillo-2026`.
+- **Protocol intern**: secció nova a `concurs/procediments-concurs.md` del repositori privat `112books/9bi-intern` (commit `0af6627`): avisar el Casal de Barri de Prosperitat, amb temps suficient, del **dia i hora del muntatge**.
+- **Obertura**: a petició de l'usuari, el servidor passa a `rang = 1..100 | Obra %03d`, `data.db` recreada (**0 vots**) i servei reiniciat; **100 obres** verificades a la BBDD i **flux de vot provat en local**. Els títols definitius (número–categoria–títol–nom) es carregaran l'1/12 amb `UPDATE` a la BBDD, sense esborrar-la, per no perdre vots.
+- **Pendent**: confirmar el dia dels premis (**16** segons l'usuari, **18** al web i al cartell), treure els números sense fotografia quan arribi la llista, i corregir el protocol intern (diu que el certificat venç el 24/12; venç el 27/12).
+- **Tasques**: cap T-NN tancada; T-01 actualitzada. Registre horari a `.taques/2026-11-30.md`.
+
+---
+
 ## Sessió 2026-11-23 — Sincronització, concurs en blanc i negre i guia d'instal·lació de RustDesk
 
 - **Punt de partida**: `main` anava **27 commits enrere** de GitHub (`d7de326bc` → `e576b682e`, fast-forward net). El remot `codeberg` del repo vell ja no existeix (*Forgejo: Cannot find repository*); la producció és `origin` → `112books/9bi`. Recompte: 3.021 posts.
