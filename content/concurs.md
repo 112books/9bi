@@ -39,7 +39,7 @@ de 9 Barris Imatge
 <a class="cal-link" href="https://www.google.com/calendar/render?action=TEMPLATE&text=Data+l%C3%ADmit+%C2%B7+Concurs+Cordoncillo+2026&dates=20261120%2F20261121&location=Casal+de+Barri+de+Prosperitat%2C+Barcelona" target="_blank" rel="noopener" data-tip="+ Calendari"><span class="cal"><span class="cal-month">Nov</span><span class="cal-day">20</span></span></a>
 <span class="cal-label">Data límit de presentació</span>
 </li>
-<li class="concurs-step" data-date="2026-12-01">
+<li class="concurs-step" data-date="2026-12-01" data-done>
 <a class="cal-link" href="https://www.google.com/calendar/render?action=TEMPLATE&text=Exposici%C3%B3+fotogr%C3%A0fica+%C2%B7+Concurs+Cordoncillo+2026&dates=20261201%2F20261231&location=Casal+de+Barri+de+Prosperitat%2C+Barcelona" target="_blank" rel="noopener" data-tip="+ Calendari"><span class="cal"><span class="cal-month">Des</span><span class="cal-day">01</span></span></a>
 <span class="cal-label">Inici de l'exposició</span>
 </li>

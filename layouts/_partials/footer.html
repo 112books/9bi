@@ -332,13 +332,14 @@
 
 <script>
     (function () {
-        // A /concurs/: les fites amb data ja passada es mostren en blanc i negre
+        // A /concurs/: les fites amb data ja passada es mostren en blanc i negre.
+        // data-done marca una fita feta abans que arribi la data (exposició muntada).
         var now = new Date();
         var todayIso = now.getFullYear() + "-" +
             String(now.getMonth() + 1).padStart(2, "0") + "-" +
             String(now.getDate()).padStart(2, "0");
         document.querySelectorAll(".concurs-step[data-date]").forEach(function (step) {
-            if (step.getAttribute("data-date") < todayIso) step.classList.add("is-past");
+            if (step.hasAttribute("data-done") || step.getAttribute("data-date") < todayIso) step.classList.add("is-past");
         });
 
         document.querySelectorAll("[data-concurs-print]").forEach(function (btn) {
