@@ -7,7 +7,7 @@ author: Alberto Sanagustín
 cover:
   image: /images/covers/fe5b6dbfb527001b.webp
   alt: El capgròs d’en Rafa
-header_image: /images/IMAGE 2026-12-01 19_30_21.jpg
+header_image: ''
 header_image_alt: El Capgròs d'en Rafa
 pinned: false
 album_url: https://www.amazon.es/photos/share/gPhNtKk8ngzp34V1SEm2xI7UIxI3VIdDLmNZMHB9QdR
