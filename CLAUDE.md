@@ -181,7 +181,6 @@ gestio/RECERCA.md               # recerca: fotògrafs de NB, cronologia concurs 
 
 > Font única: [`.taques/TASQUES.md`](.taques/TASQUES.md).
 
-- **T-01**: llista definitiva d'obres de la votació. **No cal (decisió del 30/11)**: la votació va obrir amb la numeració 1–100 i el Casal identifica les fotos pel número. Pendent només de tancar-la formalment a `TASQUES.md` i de decidir si s'anota al protocol intern que la llista de títols és opcional.
 - **T-07 🟡**: convidar editors al CMS amb accés Write (primer editor real: Ismael Utrilla, 2026-11-15).
 - **macOS i noms del CMS**: si un post creat des del gestor porta accents al nom del fitxer, `git status` en pot mostrar un duplicat fantasma (normalització Unicode). Per afegir-lo: `git -c core.precomposeunicode=false add content/posts`. Passa al post «Ella també hi era» (2026-11-15), renombrat a NFC al commit `ebd765064a`.
 - La resta a TASQUES.md.
