@@ -117,6 +117,7 @@ Els dies anteriors al 25/09 només tenen el total al registre diari (el detall h
 
 | Data | Temps | Registre |
 |---|---|---|
+| 01/12 | ~20 min (calendari dels premis i tancament de T-01 ~15 min, obertura de la votació per a la prova ~5 min) | [2026-12-01.md](2026-12-01.md) |
 | 30/11 | ~2 h 15 min (diagnòstic de la votació ~25 min, full per a en Ru ~20 min, cartell QR en PDF ~25 min, protocol del muntatge ~10 min, numeració 1–100 i obertura ~20 min, fita de l'1/12 en gris ~15 min, vot del públic en present ~10 min, tancament i documentació final ~15 min) | [2026-11-30.md](2026-11-30.md) |
 | 15/11 | ~5 h 30 min (alta d'editor ~1 h, diagnòstic del token ~40 min, guia ~40 min, filtre per autor ~1 h 30 min, audit de portades ~15 min, miniatures automàtiques ~50 min, RustDesk i neteja ~25 min) | [2026-11-15.md](2026-11-15.md) |
 | 26/10 | ~1 h 15 min (tancament ~15 min + recompte automàtic de posts ~1 h) | [2026-10-26.md](2026-10-26.md) |

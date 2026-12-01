@@ -3,6 +3,15 @@
 Notes detallades de les sessions de treball, des del 2026-09-17.
 Per a l'estat actual i la configuració del projecte, vegeu [`CLAUDE.md`](../CLAUDE.md).
 
+## Sessió 2026-12-01 — T-01 tancada i votació oberta
+
+- **Calendari dels premis aclarit**: el **16/12** es decideix el guanyador i el **18/12** és el lliurament de premis + actuació. La web, el post, el `.ics` i el cartell ja diuen 18, així que no es canvia res.
+- **T-01 tancada** com a «no cal» (la llista de títols és opcional) i nota al protocol intern (`concurs/procediments-concurs.md`, commit `66c443a`): si el Casal identifica cada foto pel número, n'hi ha prou amb la numeració.
+- **Votació oberta**: `data_inici` a `2026-11-30T00:00:00` i reinici del servei perquè l'usuari pogués provar el vot des del Casal; formulari 200, **100 obres**, **0 vots**. Les 00:00 de l'1/12 la votació ja s'havia obert sola.
+- **Registre horari**: `.taques/2026-12-01.md`.
+
+---
+
 ## Sessió 2026-11-30 — La votació del 36è concurs s'obre amb numeració provisional
 
 - **Punt de partida**: `main` 6 commits enrere de `github/main` (sessió del 23/11); fast-forward net. Recompte: **3.021 posts** i **24 fitxes de membre** (12 actius, 12 antics).
