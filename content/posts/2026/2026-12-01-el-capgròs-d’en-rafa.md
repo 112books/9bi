@@ -5,7 +5,7 @@ year: '2026'
 slug: el-capgròs-d’en-rafa
 author: Alberto Sanagustín
 cover:
-  image: /images/IMAGE 2026-12-01 19_30_21.jpg
+  image: /images/covers/fe5b6dbfb527001b.webp
   alt: El capgròs d’en Rafa
 header_image: /images/IMAGE 2026-12-01 19_30_21.jpg
 header_image_alt: El Capgròs d'en Rafa
