@@ -162,7 +162,7 @@ gestio/RECERCA.md               # recerca: fotògrafs de NB, cronologia concurs 
 - Dinahosting acaba el TLS davant d'Apache i envia `X-Forwarded-Proto`. **No usar `%{HTTPS}` sol** per redirigir (bucle 301); cal comprovar les dues condicions als `.htaccess`.
 - Regla del proveïdor: **cap document públic ha de dir «Dinahosting»**. LinuxBCN ofereix l'allotjament com a servei propi.
 - **Serveis actius**:
-  - `vots-cordoncillo.linuxbcn.com` → `~/apps/vots-cordoncillo/` (port 8301). S'obre **01/12/2026 00:00**, es tanca **15/12/2026 23:59:59**. Geofence: lat 41.441623, lon 2.179794, radi 500 m (Casal de Barri de Prosperitat). **BBDD buida** (0 vots). **T-01 CRÍTIC**: substituir les 100 obres de prova per la llista definitiva abans del 30/11.
+  - `vots-cordoncillo.linuxbcn.com` → `~/apps/vots-cordoncillo/` (port 8301). S'obre **01/12/2026 00:00**, es tanca **15/12/2026 23:59:59**. Geofence: lat 41.441623, lon 2.179794, radi 500 m (Casal de Barri de Prosperitat). **BBDD buida** (0 vots). Des del **30/11** la llista d'obres és la **numeració 1–100** (`rang = 1..100 | Obra %03d`), sense títol ni autor: el Casal identifica cada foto pel número (decisió de l'usuari), i el recompte dona un número guanyador que es comunica al Casal.
   - `formularis.linuxbcn.com` → `~/apps/formularis/` (port 8302). SMTP: `9barrisimatge-org.correoseguro.dinaserver.com:465`.
   - Certificat SSL: vàlid fins al **27/12/2026** (SAN: vots-cordoncillo, formularis, linuxbcn.com, www).
   - Telegram: `~/apps/telegram/telegram_post.py`, cron 30 min, llegeix `/posts/index.xml`. `state.json` amb 3.008 guids marcats — **no tocar ni esborrar**.
@@ -181,7 +181,7 @@ gestio/RECERCA.md               # recerca: fotògrafs de NB, cronologia concurs 
 
 > Font única: [`.taques/TASQUES.md`](.taques/TASQUES.md).
 
-- **T-01 🔴**: llista definitiva d'obres de la votació — termini **30/11/2026**.
+- **T-01**: llista definitiva d'obres de la votació. **No cal (decisió del 30/11)**: la votació va obrir amb la numeració 1–100 i el Casal identifica les fotos pel número. Pendent només de tancar-la formalment a `TASQUES.md` i de decidir si s'anota al protocol intern que la llista de títols és opcional.
 - **T-07 🟡**: convidar editors al CMS amb accés Write (primer editor real: Ismael Utrilla, 2026-11-15).
 - **macOS i noms del CMS**: si un post creat des del gestor porta accents al nom del fitxer, `git status` en pot mostrar un duplicat fantasma (normalització Unicode). Per afegir-lo: `git -c core.precomposeunicode=false add content/posts`. Passa al post «Ella també hi era» (2026-11-15), renombrat a NFC al commit `ebd765064a`.
 - La resta a TASQUES.md.

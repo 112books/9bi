@@ -12,6 +12,7 @@ Per a l'estat actual i la configuració del projecte, vegeu [`CLAUDE.md`](../CLA
 - **Protocol intern**: secció nova a `concurs/procediments-concurs.md` del repositori privat `112books/9bi-intern` (commit `0af6627`): avisar el Casal de Barri de Prosperitat, amb temps suficient, del **dia i hora del muntatge**.
 - **Obertura**: a petició de l'usuari, el servidor passa a `rang = 1..100 | Obra %03d`, `data.db` recreada (**0 vots**) i servei reiniciat; **100 obres** verificades a la BBDD i **flux de vot provat en local**. Els títols definitius (número–categoria–títol–nom) es carregaran l'1/12 amb `UPDATE` a la BBDD, sense esborrar-la, per no perdre vots.
 - **Pàgina del concurs** (commits `fb3f3967c8` i `fb13bd21af`): la fita de l'1 de desembre surt en gris des d'avui gràcies a l'atribut `data-done` (comprovat amb navegador real contra la web en línia) i la secció «El vot del públic» passa a present, amb la votació datada de l'1 al 15 de desembre.
+- **Decisió sobre la llista d'obres**: no cal carregar títols ni autors a la BBDD. El Casal té cada foto identificada pel número; el recompte dona un número guanyador i se'ls comunica. Anotat a `CLAUDE.md` i a T-01.
 - **Pendent**: confirmar el dia dels premis (**16** segons l'usuari, **18** al web i al cartell), treure els números sense fotografia quan arribi la llista, i corregir el protocol intern (diu que el certificat venç el 24/12; venç el 27/12).
 - **Tasques**: cap T-NN tancada; T-01 actualitzada. Registre horari a `.taques/2026-11-30.md`.
 
