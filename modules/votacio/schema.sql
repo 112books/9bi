@@ -36,16 +36,18 @@ CREATE TABLE IF NOT EXISTS vots (
     edicio_id       INTEGER NOT NULL REFERENCES edicions(id),
     obra_id         INTEGER NOT NULL REFERENCES obres(id),
     dispositiu_hash TEXT NOT NULL,
+    ip_ua_hash      TEXT NOT NULL DEFAULT '',
     geo_estat       TEXT NOT NULL DEFAULT 'none',
     signatura       TEXT NOT NULL,
     ts              INTEGER NOT NULL,
     paper           INTEGER NOT NULL DEFAULT 0,
-    UNIQUE (edicio_id, obra_id, dispositiu_hash)
+    UNIQUE (edicio_id, dispositiu_hash)
 );
 
 CREATE INDEX IF NOT EXISTS idx_vots_edicio ON vots(edicio_id);
 CREATE INDEX IF NOT EXISTS idx_vots_edicio_obra ON vots(edicio_id, obra_id);
 CREATE INDEX IF NOT EXISTS idx_vots_ts ON vots(ts);
+CREATE INDEX IF NOT EXISTS idx_vots_ip_ua ON vots(edicio_id, ip_ua_hash);
 
 CREATE TABLE IF NOT EXISTS visites (
     id              INTEGER PRIMARY KEY AUTOINCREMENT,

@@ -474,6 +474,25 @@ def device_hash(secret, device_id):
     return hmac_sig(secret, ("device", device_id))
 
 
+def client_ip(environ):
+    # Darrere d'Apache mod_proxy REMOTE_ADDR és 127.0.0.1; la IP real arriba a
+    # X-Forwarded-For (primer valor, els següents són proxies intermedis).
+    fwd = environ.get("HTTP_X_FORWARDED_FOR", "")
+    if fwd:
+        return fwd.split(",")[0].strip()
+    return environ.get("REMOTE_ADDR", "")
+
+
+def ip_ua_hash(secret, environ):
+    # Empremta secundària de dispositiu: IP de l'usuari + User-Agent. Permet
+    # detectar un segon vot des del mateix navegador quan la cookie `vid` s'ha
+    # esborrat o s'ha obert en mode incògnit. No és infal·lible (canvi de WiFi
+    # a 4G canvia la IP), però no requereix JS extra ni fingerprinting agressiu.
+    ip = client_ip(environ)
+    ua = environ.get("HTTP_USER_AGENT", "")[:200]
+    return hmac_sig(secret, ("ipua", ip, ua))
+
+
 def haversine_m(lat1, lon1, lat2, lon2):
     r = 6371000.0
     p1, p2 = math.radians(lat1), math.radians(lat2)
@@ -509,7 +528,7 @@ _rate = {}
 def rate_limited(environ, cfg, limit=None, bucket=""):
     if limit is None:
         limit = cfg.getint("general", "rate_limit", fallback=40)
-    ip = bucket + environ.get("REMOTE_ADDR", "?")
+    ip = bucket + (client_ip(environ) or "?")
     now = time.time()
     arr = _rate.setdefault(ip, [])
     arr = [t for t in arr if now - t < 60]
@@ -833,64 +852,78 @@ def submit_vote(environ, start_response, token):
                            page_html(i18n.get("msg_geo_blocked", ""),
                                      "<p>%s</p>" % html.escape(msg), lang))
         devhash = device_hash(secret_key(cfg), device)
+        ipuhash = ip_ua_hash(secret_key(cfg), environ)
         vot_limit = ed["vot_limit"] or 0
-        # finestra de re-vot en minuts; 0 (per defecte) = un sol vot per obra
-        # i dispositiu per tota l'edició. S'utilitza només per a les proves.
+        # Finestra de re-vot en minuts; només té sentit en mode proves
+        # (vot_limit = 0). En producció ni tan sols es consulta.
         revote_min = cfg.getint("edicio", "revote_minutes", fallback=0)
-        prev = conn.execute(
-            "SELECT COUNT(*) AS n, MAX(ts) AS t FROM vots "
-            "WHERE edicio_id=? AND obra_id=? AND dispositiu_hash=?",
-            (ed["id"], obra["id"], devhash)).fetchone()
-        repetit = prev["n"] > 0
-        prev_txt = "" if not prev["t"] else time.strftime(
-            "%d/%m/%Y a les %H:%M", time.localtime(prev["t"]))
-        if vot_limit > 0:
-            if revote_min > 0:
-                cutoff = int(time.time()) - revote_min * 60
-                recent = conn.execute(
-                    "SELECT COUNT(*) AS n FROM vots WHERE edicio_id=? AND obra_id=?"
-                    " AND dispositiu_hash=? AND ts>?",
-                    (ed["id"], obra["id"], devhash, cutoff)).fetchone()["n"]
-                if recent > 0:
-                    wait = i18n.get("msg_vote_repeat_wait", "") % revote_min
-                    return respond(environ, start_response, "200 OK",
-                                   page_html(i18n.get("msg_vote_repeat", ""),
-                                             "<p>%s</p>" % html.escape(wait), lang))
-            elif repetit:
-                # Mode exposicio (vot_limit = 1): s'explica quan va fer el vot
-                # i que la mateixa obra no es pot tornar a votar des d'aquest
-                # dispositiu, en comptes de deixar un missatge sense mes informacio.
-                cos = ("<p>%s</p><p>%s</p><p class=\"note\">%s</p>" % (
-                    html.escape(i18n.get("msg_vote_repeat", "")),
-                    html.escape(i18n.get("msg_vote_at",
-                                         "El teu vot d'aquesta obra és del %s.") % prev_txt)
-                    if prev_txt else "",
-                    html.escape(i18n.get("msg_vote_only_once",
-                                         "No es pot tornar a votar la mateixa obra "
-                                         "des d'aquest dispositiu."))))
+
+        # Hi ha un vot previ d'aquest dispositiu en aquesta edició?
+        # Capa 1: cookie `vid` (dispositiu_hash).
+        # Capa 2: IP + User-Agent, per atrapar incògnit / cookies netejades
+        #         des del mateix navegador.
+        prev_cookie = conn.execute(
+            "SELECT obra_id, ts FROM vots "
+            "WHERE edicio_id=? AND dispositiu_hash=? LIMIT 1",
+            (ed["id"], devhash)).fetchone()
+        prev_ipua = None
+        if ipuhash:
+            prev_ipua = conn.execute(
+                "SELECT obra_id, ts FROM vots "
+                "WHERE edicio_id=? AND ip_ua_hash=? AND ip_ua_hash!='' LIMIT 1",
+                (ed["id"], ipuhash)).fetchone()
+        prev = prev_cookie or prev_ipua
+        repetit = prev is not None
+
+        if vot_limit > 0 and prev is not None:
+            # Mode producció: un sol vot per dispositiu i edició. S'avisa l'usuari
+            # amb el número d'obra i la data/hora del vot previ.
+            obra_prev = conn.execute(
+                "SELECT numero FROM obres WHERE id=?",
+                (prev["obra_id"],)).fetchone()
+            num_prev = obra_prev["numero"] if obra_prev else "?"
+            prev_txt = time.strftime("%d/%m/%Y a les %H:%M",
+                                     time.localtime(prev["ts"]))
+            cos = "<p>%s</p><p class=\"note\">%s</p>" % (
+                html.escape(i18n.get("msg_vote_already_fmt",
+                                     "Ja vas votar l'obra %s el %s.") % (num_prev, prev_txt)),
+                html.escape(i18n.get("msg_vote_only_one_per_device",
+                                     "Només es permet un vot per dispositiu.")))
+            return respond(environ, start_response, "200 OK",
+                           page_html(i18n.get("msg_vote_repeat", ""), cos, lang),
+                           extra_headers=[set_device_cookie(
+                               cfg, device, (app_base(environ) or "") + "/")])
+
+        if vot_limit == 0 and revote_min > 0 and prev_cookie is not None:
+            # Mode proves amb finestra: evita doble clic involuntari.
+            cutoff = int(time.time()) - revote_min * 60
+            recent = conn.execute(
+                "SELECT COUNT(*) AS n FROM vots WHERE edicio_id=? AND obra_id=?"
+                " AND dispositiu_hash=? AND ts>?",
+                (ed["id"], obra["id"], devhash, cutoff)).fetchone()["n"]
+            if recent > 0:
+                wait = i18n.get("msg_vote_repeat_wait", "") % revote_min
                 return respond(environ, start_response, "200 OK",
-                               page_html(i18n.get("msg_vote_repeat", ""), cos, lang))
+                               page_html(i18n.get("msg_vote_repeat", ""),
+                                         "<p>%s</p>" % html.escape(wait), lang))
+
         ts = int(time.time())
         sig = hmac_sig(secret_key(cfg), (ed["id"], obra["id"], devhash, ts))
-        # INSERT OR REPLACE: amb vot_limit = 0 (mode obert de proves) es pot
-        # tornar a votar la mateixa obra i el registre anterior se substitueix,
-        # en lloc de xocar amb la restricció UNIQUE de la taula.
+        # En producció, la UNIQUE (edicio_id, dispositiu_hash) impedeix inserir
+        # dues files; en mode proves (vot_limit=0) INSERT OR REPLACE substitueix
+        # el vot anterior del mateix dispositiu.
         conn.execute(
-            "INSERT OR REPLACE INTO vots (edicio_id,obra_id,dispositiu_hash,geo_estat,signatura,ts,paper)"
-            " VALUES (?,?,?,?,?,?,0)",
-            (ed["id"], obra["id"], devhash, geo_estat, sig, ts))
+            "INSERT OR REPLACE INTO vots (edicio_id,obra_id,dispositiu_hash,"
+            "ip_ua_hash,geo_estat,signatura,ts,paper)"
+            " VALUES (?,?,?,?,?,?,?,0)",
+            (ed["id"], obra["id"], devhash, ipuhash, geo_estat, sig, ts))
         conn.commit()
-        # recompte de vots d'aquest dispositiu en aquesta edició
-        n = conn.execute(
-            "SELECT COUNT(*) AS n FROM vots WHERE edicio_id=? AND dispositiu_hash=?",
-            (ed["id"], devhash)).fetchone()["n"]
+
         if vot_limit == 0 and repetit:
             missatge = i18n.get("msg_vote_again", "")
         else:
             missatge = i18n.get("msg_vote_ok", "")
-        cos = "<p>%s</p><p class=\"note\">%s</p>" % (
-            html.escape(missatge),
-            html.escape(i18n.get("msg_vote_count_one" if n == 1 else "msg_vote_count", "") % n))
+        cos = "<p>%s</p>" % html.escape(missatge)
         cookies = [set_device_cookie(cfg, device, (app_base(environ) or "") + "/")]
         return respond(environ, start_response, "200 OK",
                        page_html(missatge, cos, lang),

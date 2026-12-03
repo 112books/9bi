@@ -303,9 +303,10 @@ def pick_lang(environ):
     return DEFAULT_LANG
 
 
-# Disseny: tipus de lletra, colors i mesures d'un web de col·lectiu fotogràfic
-# (tema fosc per defecte, accent vermell, Montserrat + Gillius ADF). Els tipus de
-# lletra són woff2/otf servits pel docroot del subdomini (/fonts/).
+# Disseny: els mateixos tipus de lletra, colors i mesures que
+# 9barrisimatge.org (tema fosc per defecte, accent #e03131, Montserrat +
+# Gillius ADF). Els tipus de lletra són els mateixos fitxers que servir el
+# web, còpiats a /fonts/ del docroot del subdomini.
 PAGE_CSS = """
 @font-face{font-family:"Montserrat";font-style:normal;font-weight:400;font-display:swap;
   src:url(/fonts/montserrat/montserrat-latin-400-normal.woff2) format("woff2")}
@@ -425,63 +426,7 @@ p.where b{color:var(--primary)}
 """
 
 
-def cfg_str(cfg, section, key, fallback=""):
-    """valor de configuració en text, amb valor per defecte si no hi és."""
-    try:
-        v = cfg.get(section, key, fallback=fallback)
-    except Exception:
-        return fallback
-    v = (v or "").strip()
-    return v or fallback
-
-
-def lloc_votacio(cfg=None, i18n=None):
-    """nom del lloc on es fa la votació: [edicio] lloc_votacio de la config,
-    o el text genèric de la traducció si no se n'ha posat cap."""
-    i18n = i18n or get_i18n(DEFAULT_LANG)
-    defecte = i18n.get("lloc_desconegut", "l'espai on es fa la votació")
-    if cfg is None:
-        return defecte
-    return cfg_str(cfg, "edicio", "lloc_votacio", defecte)
-
-
-def fmt2(text, a, b):
-    """text amb dos marcadors (%d, %s). Si la traducció no els porta, es
-    deixa tal qual enlloc de petar: és text d'una traducció, no codi."""
-    try:
-        return text % (a, b)
-    except (TypeError, ValueError):
-        return text
-
-
-def html_link(url, label):
-    """Enllaç del peu. Sense URL configurada no imprimeix res: així no hi ha
-    ni un enllaç mort ni text sense destí quan qui l'instal·la no vol posar
-    cap URL (és el cas del config.example.ini, que les deixa buides)."""
-    if not url:
-        return ""
-    return '<a href="%s">%s</a>' % (html.escape(url, quote=True), html.escape(label))
-
-
 def page_html(title, body, lang):
-    # La marca i els enllaços del peu surten de la configuració, de manera que
-    # el mòdul no porti el nom ni les URL de ningú: els posa qui l'instal·la
-    # ([general] entitat, subtitol, url_home, url_edicio, url_privacitat).
-    cfg = load_config()
-    i18n = get_i18n(lang)
-    entitat = cfg_str(cfg, "general", "entitat")
-    subtitol = cfg_str(cfg, "general", "subtitol")
-    marca = ""
-    if entitat:
-        marca = '<div class="brand"><strong>%s</strong>%s</div>' % (
-            html.escape(entitat),
-            '<span>%s</span>' % html.escape(subtitol) if subtitol else "")
-    enllaços = (html_link(cfg_str(cfg, "general", "url_edicio"),
-                         i18n.get("link_concurs", "Torna al concurs"))
-                + html_link(cfg_str(cfg, "general", "url_home"),
-                            i18n.get("link_home", "Web")))
-    peu_priv = html_link(cfg_str(cfg, "general", "url_privacitat"),
-                         i18n.get("link_privacy", "Protecció de dades"))
     return ("<!doctype html><html lang=\"%s\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
             "<meta name=\"robots\" content=\"noindex,nofollow\">"
@@ -489,13 +434,19 @@ def page_html(title, body, lang):
             "<style>%s</style></head><body>"
             "<div class=\"band\"></div>"
             "<div class=\"vwrap\">"
-            "%s"
+            "<div class=\"brand\"><strong>9 Barris Imatge</strong>"
+            "<span>36è Concurs fotogràfic Josep Antón Cordoncillo</span></div>"
             "<main>%s</main>"
-            "%s%s"
+            "<p class=\"home\">"
+            "<a href=\"https://9barrisimatge.org/concurs/\">%s</a>"
+            "<a href=\"https://9barrisimatge.org/\">%s</a></p>"
+            "<p class=\"foot\">"
+            "<a href=\"https://9barrisimatge.org/privacitat/\">%s</a></p>"
             "</div></body></html>" % (
-                html.escape(lang), html.escape(title), PAGE_CSS, marca, body,
-                ('<p class="home">%s</p>' % enllaços) if enllaços else "",
-                ('<p class="foot">%s</p>' % peu_priv) if peu_priv else ""))
+                html.escape(lang), html.escape(title), PAGE_CSS, body,
+                html.escape(get_i18n(lang).get("link_concurs", "Torna al concurs")),
+                html.escape(get_i18n(lang).get("link_home", "Web de 9 Barris Imatge")),
+                html.escape(get_i18n(lang).get("link_privacy", "Protecció de dades"))))
 
 
 def respond(environ, start_response, status, body, content_type="text/html; charset=utf-8",
@@ -521,6 +472,25 @@ def csrf_token(secret, device_id):
 
 def device_hash(secret, device_id):
     return hmac_sig(secret, ("device", device_id))
+
+
+def client_ip(environ):
+    # Darrere d'Apache mod_proxy REMOTE_ADDR és 127.0.0.1; la IP real arriba a
+    # X-Forwarded-For (primer valor, els següents són proxies intermedis).
+    fwd = environ.get("HTTP_X_FORWARDED_FOR", "")
+    if fwd:
+        return fwd.split(",")[0].strip()
+    return environ.get("REMOTE_ADDR", "")
+
+
+def ip_ua_hash(secret, environ):
+    # Empremta secundària de dispositiu: IP de l'usuari + User-Agent. Permet
+    # detectar un segon vot des del mateix navegador quan la cookie `vid` s'ha
+    # esborrat o s'ha obert en mode incògnit. No és infal·lible (canvi de WiFi
+    # a 4G canvia la IP), però no requereix JS extra ni fingerprinting agressiu.
+    ip = client_ip(environ)
+    ua = environ.get("HTTP_USER_AGENT", "")[:200]
+    return hmac_sig(secret, ("ipua", ip, ua))
 
 
 def haversine_m(lat1, lon1, lat2, lon2):
@@ -558,7 +528,7 @@ _rate = {}
 def rate_limited(environ, cfg, limit=None, bucket=""):
     if limit is None:
         limit = cfg.getint("general", "rate_limit", fallback=40)
-    ip = bucket + environ.get("REMOTE_ADDR", "?")
+    ip = bucket + (client_ip(environ) or "?")
     now = time.time()
     arr = _rate.setdefault(ip, [])
     arr = [t for t in arr if now - t < 60]
@@ -783,8 +753,7 @@ def vote_page(environ, start_response, token, base=""):
         note = i18n.get("vote_note_mbl", "")
         conditions = ""
         if cfg.getboolean("edicio", "mostrar_condicions", fallback=False):
-            conditions = fmt2(i18n.get("vote_conditions", ""), ed["radi"] or 0,
-                              lloc_votacio(cfg, i18n))
+            conditions = i18n.get("vote_conditions", "")
         body = make_vote_form(ed, works, lang, token, csrf, include_geo, geo_js,
                               note=note, conditions=conditions, base=base)
         return respond(environ, start_response, "200 OK",
@@ -878,70 +847,83 @@ def submit_vote(environ, start_response, token):
             if geo_dist is not None:
                 msg = i18n.get("geo_error_hard_fmt", "") % (ed["radi"], fmt_dist(geo_dist))
             else:
-                msg = fmt2(i18n.get("geo_error_hard", ""), ed["radi"] or 0,
-                           lloc_votacio(i18n=i18n))
+                msg = i18n.get("geo_error_hard", "")
             return respond(environ, start_response, "403 Forbidden",
                            page_html(i18n.get("msg_geo_blocked", ""),
                                      "<p>%s</p>" % html.escape(msg), lang))
         devhash = device_hash(secret_key(cfg), device)
+        ipuhash = ip_ua_hash(secret_key(cfg), environ)
         vot_limit = ed["vot_limit"] or 0
-        # finestra de re-vot en minuts; 0 (per defecte) = un sol vot per obra
-        # i dispositiu per tota l'edició. S'utilitza només per a les proves.
+        # Finestra de re-vot en minuts; només té sentit en mode proves
+        # (vot_limit = 0). En producció ni tan sols es consulta.
         revote_min = cfg.getint("edicio", "revote_minutes", fallback=0)
-        prev = conn.execute(
-            "SELECT COUNT(*) AS n, MAX(ts) AS t FROM vots "
-            "WHERE edicio_id=? AND obra_id=? AND dispositiu_hash=?",
-            (ed["id"], obra["id"], devhash)).fetchone()
-        repetit = prev["n"] > 0
-        prev_txt = "" if not prev["t"] else time.strftime(
-            "%d/%m/%Y a les %H:%M", time.localtime(prev["t"]))
-        if vot_limit > 0:
-            if revote_min > 0:
-                cutoff = int(time.time()) - revote_min * 60
-                recent = conn.execute(
-                    "SELECT COUNT(*) AS n FROM vots WHERE edicio_id=? AND obra_id=?"
-                    " AND dispositiu_hash=? AND ts>?",
-                    (ed["id"], obra["id"], devhash, cutoff)).fetchone()["n"]
-                if recent > 0:
-                    wait = i18n.get("msg_vote_repeat_wait", "") % revote_min
-                    return respond(environ, start_response, "200 OK",
-                                   page_html(i18n.get("msg_vote_repeat", ""),
-                                             "<p>%s</p>" % html.escape(wait), lang))
-            elif repetit:
-                # Mode exposicio (vot_limit = 1): s'explica quan va fer el vot
-                # i que la mateixa obra no es pot tornar a votar des d'aquest
-                # dispositiu, en comptes de deixar un missatge sense mes informacio.
-                cos = ("<p>%s</p><p>%s</p><p class=\"note\">%s</p>" % (
-                    html.escape(i18n.get("msg_vote_repeat", "")),
-                    html.escape(i18n.get("msg_vote_at",
-                                         "El teu vot d'aquesta obra és del %s.") % prev_txt)
-                    if prev_txt else "",
-                    html.escape(i18n.get("msg_vote_only_once",
-                                         "No es pot tornar a votar la mateixa obra "
-                                         "des d'aquest dispositiu."))))
+
+        # Hi ha un vot previ d'aquest dispositiu en aquesta edició?
+        # Capa 1: cookie `vid` (dispositiu_hash).
+        # Capa 2: IP + User-Agent, per atrapar incògnit / cookies netejades
+        #         des del mateix navegador.
+        prev_cookie = conn.execute(
+            "SELECT obra_id, ts FROM vots "
+            "WHERE edicio_id=? AND dispositiu_hash=? LIMIT 1",
+            (ed["id"], devhash)).fetchone()
+        prev_ipua = None
+        if ipuhash:
+            prev_ipua = conn.execute(
+                "SELECT obra_id, ts FROM vots "
+                "WHERE edicio_id=? AND ip_ua_hash=? AND ip_ua_hash!='' LIMIT 1",
+                (ed["id"], ipuhash)).fetchone()
+        prev = prev_cookie or prev_ipua
+        repetit = prev is not None
+
+        if vot_limit > 0 and prev is not None:
+            # Mode producció: un sol vot per dispositiu i edició. S'avisa l'usuari
+            # amb el número d'obra i la data/hora del vot previ.
+            obra_prev = conn.execute(
+                "SELECT numero FROM obres WHERE id=?",
+                (prev["obra_id"],)).fetchone()
+            num_prev = obra_prev["numero"] if obra_prev else "?"
+            prev_txt = time.strftime("%d/%m/%Y a les %H:%M",
+                                     time.localtime(prev["ts"]))
+            cos = "<p>%s</p><p class=\"note\">%s</p>" % (
+                html.escape(i18n.get("msg_vote_already_fmt",
+                                     "Ja vas votar l'obra %s el %s.") % (num_prev, prev_txt)),
+                html.escape(i18n.get("msg_vote_only_one_per_device",
+                                     "Només es permet un vot per dispositiu.")))
+            return respond(environ, start_response, "200 OK",
+                           page_html(i18n.get("msg_vote_repeat", ""), cos, lang),
+                           extra_headers=[set_device_cookie(
+                               cfg, device, (app_base(environ) or "") + "/")])
+
+        if vot_limit == 0 and revote_min > 0 and prev_cookie is not None:
+            # Mode proves amb finestra: evita doble clic involuntari.
+            cutoff = int(time.time()) - revote_min * 60
+            recent = conn.execute(
+                "SELECT COUNT(*) AS n FROM vots WHERE edicio_id=? AND obra_id=?"
+                " AND dispositiu_hash=? AND ts>?",
+                (ed["id"], obra["id"], devhash, cutoff)).fetchone()["n"]
+            if recent > 0:
+                wait = i18n.get("msg_vote_repeat_wait", "") % revote_min
                 return respond(environ, start_response, "200 OK",
-                               page_html(i18n.get("msg_vote_repeat", ""), cos, lang))
+                               page_html(i18n.get("msg_vote_repeat", ""),
+                                         "<p>%s</p>" % html.escape(wait), lang))
+
         ts = int(time.time())
         sig = hmac_sig(secret_key(cfg), (ed["id"], obra["id"], devhash, ts))
-        # INSERT OR REPLACE: amb vot_limit = 0 (mode obert de proves) es pot
-        # tornar a votar la mateixa obra i el registre anterior se substitueix,
-        # en lloc de xocar amb la restricció UNIQUE de la taula.
+        # En producció, la UNIQUE (edicio_id, dispositiu_hash) impedeix inserir
+        # dues files; en mode proves (vot_limit=0) INSERT OR REPLACE substitueix
+        # el vot anterior del mateix dispositiu.
         conn.execute(
-            "INSERT OR REPLACE INTO vots (edicio_id,obra_id,dispositiu_hash,geo_estat,signatura,ts,paper)"
-            " VALUES (?,?,?,?,?,?,0)",
-            (ed["id"], obra["id"], devhash, geo_estat, sig, ts))
+            "INSERT OR REPLACE INTO vots (edicio_id,obra_id,dispositiu_hash,"
+            "ip_ua_hash,geo_estat,signatura,ts,paper)"
+            " VALUES (?,?,?,?,?,?,?,0)",
+            (ed["id"], obra["id"], devhash, ipuhash, geo_estat, sig, ts))
         conn.commit()
-        # recompte de vots d'aquest dispositiu en aquesta edició
-        n = conn.execute(
-            "SELECT COUNT(*) AS n FROM vots WHERE edicio_id=? AND dispositiu_hash=?",
-            (ed["id"], devhash)).fetchone()["n"]
+
         if vot_limit == 0 and repetit:
             missatge = i18n.get("msg_vote_again", "")
         else:
             missatge = i18n.get("msg_vote_ok", "")
-        cos = "<p>%s</p><p class=\"note\">%s</p>" % (
-            html.escape(missatge),
-            html.escape(i18n.get("msg_vote_count_one" if n == 1 else "msg_vote_count", "") % n))
+        cos = "<p>%s</p>" % html.escape(missatge)
         cookies = [set_device_cookie(cfg, device, (app_base(environ) or "") + "/")]
         return respond(environ, start_response, "200 OK",
                        page_html(missatge, cos, lang),
