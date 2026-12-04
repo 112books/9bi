@@ -2,6 +2,11 @@
 /* 9 Barris Imatge — personalització del theme  */
 /* ============================================ */
 
+/* ---- Foto de capçalera: espai amb el títol ---- */
+.post-header-photo {
+  margin: 0 0 1.5rem;
+}
+
 /* ---- Tipografies autoallotjades (sense CDN, RGPD) ---- */
 @font-face {
   font-family: "Montserrat";

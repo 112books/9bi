@@ -1,15 +1,16 @@
-{{- if ne .RelPermalink "/concurs/" -}}
+{{- $avisURL := "/2026/12/36a-edició-del-concurs-de-fotografia--lliurament-de-premis-concert.html" -}}
+{{- if not (strings.Contains .RelPermalink "lliurament-de-premis-concert") -}}
 {{- $logo := resources.Get "images/logo-header.jpg" -}}
 <div class="avis-concurs" id="avis-concurs" hidden>
-  <a class="avis-concurs-body" href="{{ "/concurs/" | relURL }}">
+  <a class="avis-concurs-body" href="{{ $avisURL | relURL }}">
     {{- with $logo }}
     <img class="avis-concurs-logo" src="{{ .RelPermalink }}" width="138" height="229" alt="9 Barris Imatge" loading="lazy" decoding="async">
     {{- end }}
     <span class="avis-concurs-text">
-      <span class="avis-concurs-kicker">36a edició</span>
-      <strong class="avis-concurs-title">Concurs fotogràfic<br>Josep Antón Cordoncillo</strong>
-      <span class="avis-concurs-dates">Del 25 de setembre al 20 de novembre</span>
-      <span class="avis-concurs-cta">Participa-hi!</span>
+      <span class="avis-concurs-kicker">18 de desembre, 20 h</span>
+      <strong class="avis-concurs-title">Lliurament de premis<br>+ concert</strong>
+      <span class="avis-concurs-dates">Lola &amp; Woolfi Rhythm and Blues + Luchi</span>
+      <span class="avis-concurs-cta">Vine al Casal!</span>
     </span>
   </a>
   <button class="avis-concurs-close" type="button" aria-label="Tanca l'avís del concurs">&times;</button>
