@@ -39,13 +39,13 @@ El proper divendres 18 de desembre, a les 20 h, els membres de 9 Barris Imatge t
 
 Encara sou a temps d’emetre el vostre vot per a la categoria del Premi del Públic. Enguany estrenem un nou sistema de **votació mitjançant codi QR,** que us permetrà participar-hi d’una manera ben senzilla.
 
-Com ja és costum, aprofitarem la vetllada per gaudir també de la cultura en directe. Enguany comptarem amb l’actuació del grup Km Zero: **Lola & Woolfi Rhythm and Blues + Luchi**, per compartir una jornada que celebra la fotografia, la música i la cultura popular.
+Com ja és costum, aprofitarem la vetllada per gaudir també de la cultura en directe. Enguany comptarem amb l’actuació del grup Km Zero: [**Lola & Woolfi Rhythm and Blues + Luchi**,](https://www.instagram.com/javierwoolfi/) per compartir una jornada que celebra la fotografia, la música i la cultura popular.
 
 Una bona ocasió per trobar-nos, celebrar la fotografia i gaudir plegats d’una vetllada cultural.
 
 **Recordeu:**
 
 - **Dia i hora:** divendres 18 de desembre, a les 20 h.
-- **Lloc:** Casal de Barri de Prosperitat.
+- **Lloc:** [Casal de Barri de Prosperitat](https://maps.app.goo.gl/kaTy584bFLjSdXzK6).
 - **Exposició:** de l’1 al 30 de desembre.
-- **Organitzen:** 9 Barris Imatge i Casal de Barri de Prosperitat.
+- **Organitzen:** [9 Barris Imatge](https://www.instagram.com/9barrisimatge_oficial/) i [Casal de Barri de Prosperitat](https://www.instagram.com/casalbprospe/).
