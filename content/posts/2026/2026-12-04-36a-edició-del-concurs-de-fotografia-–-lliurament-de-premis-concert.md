@@ -5,7 +5,7 @@ year: '2026'
 slug: 36a-edició-del-concurs-de-fotografia-–-lliurament-de-premis-concert
 author: Joan "Linux" Martínez i Serres
 cover:
-  image: /images/cartell-entrega-premis-cordoncillo.2026.png
+  image: /images/covers/cdf708672eee9bb4.webp
   alt: Cartell dissenyat pel Casal de Barri de Prosperitat per anunciar l’acte de lliurament de premis.
 header_image: /images/cartell-entrega-premis-cordoncillo.2026.png
 header_image_alt: Cartell dissenyat pel Casal de Barri de Prosperitat per anunciar l’acte de lliurament de premis.
