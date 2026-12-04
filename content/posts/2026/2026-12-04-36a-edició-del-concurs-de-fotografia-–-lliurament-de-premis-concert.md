@@ -47,3 +47,5 @@ Una bona ocasió per trobar-nos, celebrar la fotografia i gaudir plegats d’una
 - **Lloc:** [Casal de Barri de Prosperitat](https://maps.app.goo.gl/kaTy584bFLjSdXzK6).
 - **Exposició:** de l’1 al 30 de desembre.
 - **Organitzen:** [9 Barris Imatge](https://www.instagram.com/9barrisimatge_oficial/) i [Casal de Barri de Prosperitat](https://www.instagram.com/casalbprospe/).
+
+Fotografies: Joan LInux
