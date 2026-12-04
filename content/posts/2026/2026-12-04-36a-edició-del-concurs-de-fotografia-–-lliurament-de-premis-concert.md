@@ -33,8 +33,6 @@ seoTitle: 36a edició del Concurs de Fotografia Josep Antón Cordoncillo | 9 Bar
 description: El 18 de desembre celebrem el lliurament de premis del 36è Concurs de Fotografia Josep Antón Cordoncillo, amb música en directe al Casal de Barri de Prosperitat.
 ---
 
-![Cartell dissenyat pel Casal de Barri de Prosperitat per anunciar l’acte de lliurament de premis.](/images/cartell-entrega-premis-cordoncillo.2026.png "Cartell dissenyat pel Casal de Barri de Prosperitat per anunciar l’acte de lliurament de premis.")
-
 El proper divendres 18 de desembre, a les 20 h, els membres de 9 Barris Imatge tindrem la joia de lliurar els magnífics trofeus, dissenyats pel nostre estimat «Carlitos», als guanyadors de la 36a edició del Concurs de Fotografia Josep Antón Cordoncillo. També farem entrega dels premis en metàl·lic corresponents a cadascuna de les categories.
 
 Encara sou a temps d’emetre el vostre vot per a la categoria del Premi del Públic. Enguany estrenem un nou sistema de **votació mitjançant codi QR,** que us permetrà participar-hi d’una manera ben senzilla.
