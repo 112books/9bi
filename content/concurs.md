@@ -150,7 +150,8 @@ de 9 Barris Imatge
 <li>A l'exposició hi ha un <strong>únic codi QR</strong>, ben visible, per escanejar amb la càmera del mòbil.</li>
 <li>Cada fotografia exposada portarà <strong>el seu número</strong> ben visible al costat de l'obra.</li>
 <li>En obrir-se la pàgina del QR, cal <strong>indicar el número de la fotografia</strong> que es vol votar.</li>
-<li>El sistema guarda els vots de forma <strong>anònima</strong> i, des del mateix dispositiu, només permet <strong>un vot per obra</strong>, per garantir la transparència en el recompte.</li>
+<li>Cal <strong>permetre la ubicació</strong> al mòbil: el sistema comprova que ets a menys de 500 m del Casal. Si obres el QR des d'Instagram o WhatsApp, sovint la ubicació queda bloquejada; obre'l amb la càmera o amb el navegador del telèfon.</li>
+<li>El sistema guarda el vot de forma <strong>anònima</strong> i només permet <strong>un vot per dispositiu</strong>, que no es pot canviar un cop enviat, per garantir la transparència en el recompte.</li>
 </ul>
 <h3>Premi del públic</h3>
 <p>El premi del públic serà de <strong>100 €</strong>, amb la votació oberta de l'1 al 15 de desembre de 2026. La fotografia més votada el recollirà al lliurament de premis del <strong>18 de desembre</strong>.</p>
