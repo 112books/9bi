@@ -347,3 +347,13 @@ Per a l'estat actual i la configuració del projecte, vegeu [`CLAUDE.md`](../CLA
   - Retrat gegant col·lectiu per barri: estat `idea`, sense dades.
   - Plantilles `layouts/projectes/{list,single}.html`: fitxa, sessions (només columnes amb dades; desplaçament horitzontal al mòbil amb `.projecte-taula`) i mosaic dels articles de l'etiqueta. Les tasques **no** surten.
 - Verificat: build net, navegador a 1280 i 375 px sense desbordament, Sveltia accepta el config (31 col·leccions).
+
+---
+
+## Sessió 2026-12-06 — La foto principal enllaça a l'àlbum de fotos
+
+- **Petició de l'usuari**: si un article té un àlbum de fotos vinculat (album_url), la imatge principal també ha de fer-hi un enllaç per accedir a les fotos fent-hi clic.
+- **Decisions confirmades per l'usuari**: (1) només a la fitxa de l'article — al mosaic el clic continua portant al post; (2) obertura en pestanya nova, com el botó «Veure tot l'àlbum de fotos».
+- **Canvi** (commit ed8f7ec61b): layouts/single.html embolcalla la portada amb un enllaç (classe cover-album-link, target=_blank, rel=noopener, aria-label «Obre l'àlbum de fotos complet en una pestanya nova») quan hi ha album_url i cover.image, i la portada no està amagada (cover.hiddenInSingle / cover.hidden). CSS: .cover-album-link { display: block }, sense efecte visual. No s'ha duplicat la plantilla del tema.
+- **Cobertura**: 2.836 de 3.023 posts generats amb l'enllaç (2.841 tenen portada i àlbum; la resta, portada amagada o album_url buit).
+- **Verificat**: build net (6.620 pàgines); mostra creuada de 60 fitxers amb àlbum (tots amb enllaç) i 40 amb portada sense àlbum (cap enllaç). Nota: els album_url mal formats heretats de Blogger (~27 amb cometes o espais) ja generaven enllaços trencats al botó; no s'hi ha tocat.
