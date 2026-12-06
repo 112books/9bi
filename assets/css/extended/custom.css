@@ -281,6 +281,49 @@ h1, h2, h3, h4, h5, h6 {
 }
 .cover-album-link {
   display: block;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius);
+}
+.cover-album-link .entry-cover img {
+  transition: transform 0.35s ease;
+}
+.cover-album-link:hover .entry-cover img,
+.cover-album-link:focus-visible .entry-cover img {
+  transform: scale(1.02);
+}
+.cover-album-hint {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.2;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  pointer-events: none;
+}
+.cover-album-link:hover .cover-album-hint,
+.cover-album-link:focus-visible .cover-album-hint {
+  opacity: 1;
+}
+@media (hover: none) {
+  .cover-album-hint {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cover-album-link .entry-cover img {
+    transition: none;
+  }
+  .cover-album-link:hover .entry-cover img,
+  .cover-album-link:focus-visible .entry-cover img {
+    transform: none;
+  }
 }
 
 /* ---- Peu: banda, columnes i línia inferior ---- */

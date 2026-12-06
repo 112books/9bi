@@ -42,6 +42,7 @@
   {{- end }}
   {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
   {{- if $albumCover }}
+  <span class="cover-album-hint" aria-hidden="true">Àlbum de fotos &rarr;</span>
   </a>
   {{- end }}
   {{- if (.Param "ShowToc") }}
