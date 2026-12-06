@@ -4,7 +4,9 @@ date: 2026-12-06T22:22:00
 year: '2026'
 slug: 2026-12-04-eskamot-i-surroca-omplen-de-música-en-català-el-casal-de-barri-de-prosperitat
 author: Joan "Linux" Martínez i Serres
-cover: null
+cover:
+  image: /images/DSCF9920.jpg
+  alt: ''
 header_image: /images/DSCF9920.jpg
 header_image_alt: En Guillem que per una nit va estar a la bateria en lloc de cap tècnic del Casal de barri de Prosperitat
 pinned: false
