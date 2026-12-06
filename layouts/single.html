@@ -36,7 +36,14 @@
     {{- end }}
   </header>
   {{- $isHidden := (.Param "cover.hiddenInSingle") | default (.Param "cover.hidden") | default false }}
+  {{- $albumCover := and .Params.album_url .Params.cover.image (not $isHidden) }}
+  {{- if $albumCover }}
+  <a class="cover-album-link" href="{{ .Params.album_url }}" target="_blank" rel="noopener" aria-label="Obre l'àlbum de fotos complet en una pestanya nova">
+  {{- end }}
   {{- partial "cover.html" (dict "cxt" . "IsSingle" true "isHidden" $isHidden) }}
+  {{- if $albumCover }}
+  </a>
+  {{- end }}
   {{- if (.Param "ShowToc") }}
   {{- partial "toc.html" . }}
   {{- end }}
