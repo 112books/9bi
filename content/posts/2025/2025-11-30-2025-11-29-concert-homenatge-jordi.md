@@ -2,26 +2,34 @@
 title: 2025-11-29 - Concert homenatge a Jordi Lapedra
 date: 2025-11-30T18:56:00+0100
 year: 2025
-author: Joan "Linux" Martínez i Serres
 slug: 2025-11-29-concert-homenatge-jordi
+author: Joan "Linux" Martínez i Serres
+cover: null
+header_image: /images/IMG_3074.jpg
+header_image_alt: ''
+pinned: false
+album_url: ''
+videos: []
 tags:
-- barri
-- Casal de la Prosperitat
-- Comunitat
-- concert
-- cultura local
-- Fotografia de concerts
-- Homenatge
-- jordi lapedra
-- Música en directe
-- nou barris
-- Prosperitat
-- Reportatge fotogràfic
-- the sustanciaos
-- vídeo
+  - barri
+  - Casal de la Prosperitat
+  - Comunitat
+  - concert
+  - cultura local
+  - Fotografia de concerts
+  - Homenatge
+  - jordi lapedra
+  - Música en directe
+  - nou barris
+  - Prosperitat
+  - Reportatge fotogràfic
+  - the sustanciaos
+  - vídeo
+seoTitle: ''
+description: ''
 ---
 
-Aquest dissabte s’ha celebrat un homenatge molt especial a un dels personatges més singulars que ha donat Nou Barris: **Jordi Lapedra**, un artista difícil de classificar que, entre moltes altres aventures, va donar vida a **The Sustancia****os**.
+Aquest dissabte s’ha celebrat un homenatge molt especial a un dels personatges més singulars que ha donat Nou Barris: **Jordi Lapedra**, un artista difícil de classificar que, entre moltes altres aventures, va donar vida a **The Sustancia\*\*\*\*os**.
 
 La música va ser, com havia de ser, la protagonista absoluta. Però la jornada va anar més enllà del concert: retrobaments inesperats, abraçades llargues, records compartits i, fins i tot, menjar per recuperar forces —amb pernil del bo, faltaria més.
 
