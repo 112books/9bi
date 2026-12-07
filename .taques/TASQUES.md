@@ -43,6 +43,7 @@ Prioritats: 🔴 crític · 🟠 abans de l'exposició · 🟡 quan puguem · �
 
 | Data | ID | Tasca | Temps | Commit |
 |---|---|---|---|---|
+| 07/12 | — | **Taro Photo App v1.0.3 publicada a Codeberg**: inclou el bloc de geolocalització al formulari de votació i l'arranjament del canvi d'idioma; `CHANGELOG.md` amb l'entrada 1.0.3 (sense migració de BBDD). Snapshot d'un commit (`8427b3fe22`, 241 fitxers) a `taro/main` + tag `v1.0.3`; build de verificació previ amb `DRY_RUN=1` | ~25 min | `ef8d013d97` (worktree) |
 | 07/12 | — | **Taro: mòdul de votació sincronitzat** amb el 9bi: `app.py` idèntic (bloc de geolocalització i ordre de l'i18n), `i18n/{ca,es,en}.ini` al dia i typo «per poder Voting» corregit al `ca.ini` | ~10 min | `ada62ff8af` |
 | 07/12 | — | **Votació: l'idioma triat ja no el tapa el català**: `get_i18n` carregava el català al final i sobreescrivia es i en; ara el català va primer com a base. Verificat a producció amb `?lang=ca/es/en` | ~20 min | `9c082f49fd` |
 | 07/12 | — | **Votació: bloc de geolocalització (opció A)**: sense ubicació confirmada el botó «Envia el vot» queda inactiu, surt un bloc amb els passos per a iPhone i Android (fonts oficials d'Apple i de Google) i, si s'intenta enviar, no es fa el POST. Desplegat a `vots-cordoncillo` amb còpies de seguretat i reinici; cap vot tocat | ~1 h 15 min | `471ec5607e` |

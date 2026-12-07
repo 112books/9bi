@@ -44,7 +44,7 @@ Lloc web estàtic del **Col·lectiu 9 Barris Imatge** (Barcelona), migrat de Blo
 - Producció: `https://9barrisimatge.org/`, desplegada per `.github/workflows/deploy.yml` des del push a `main`.
 - Repositori de producció i CMS: **GitHub `112books/9bi`** (`main`). Publicació: `git push github main`.
 - Remotes locals: `github` = GitHub (`https://github.com/112books/9bi.git`, producció); `taro` = Codeberg (`ssh://git@codeberg.org/linuxbcn/taro-photo-app.git`, distribuïble); `origin` apunta al repo vell `linuxbcn/9bi`, **esborrat el 2026-10-04**.
-- **Taro Photo App (distribució)**: `https://codeberg.org/linuxbcn/taro-photo-app` (`main` + tags `v1.0.0`, `v1.0.1`). Repositori net amb el web, el bundle `modules/taro/`, el mòdul opcional de Telegram, `INSTALL.md` i `CHANGELOG.md`, sense contingut ni dades del 9bi. Branca local de treball `taro-neta` (worktree `tmp/taro-neta`); es publica amb `scripts/publish-taro.sh X.Y.Z`.
+- **Taro Photo App (distribució)**: `https://codeberg.org/linuxbcn/taro-photo-app` (`main` + tags `v1.0.0`, `v1.0.1`, `v1.0.2`, `v1.0.3`). Repositori net amb el web, el bundle `modules/taro/`, el mòdul opcional de Telegram, `INSTALL.md` i `CHANGELOG.md`, sense contingut ni dades del 9bi. Branca local de treball `taro-neta` (worktree `tmp/taro-neta`); es publica amb `scripts/publish-taro.sh X.Y.Z`.
 - Tema PaperMod vendored a `themes/PaperMod/`.
 - **Posts actuals**: 3.024 (3.006 migrats de Blogger + 18 articles nous), 19 carpetes d'anys (2008–2026).
 
