@@ -5,7 +5,7 @@ year: 2025
 slug: 2025-11-29-concert-homenatge-jordi
 author: Joan "Linux" Martínez i Serres
 cover:
-  image: /images/IMG_3074.jpg
+  image: /images/covers/da8dd3a51eabb197.webp
   alt: ''
 header_image: /images/IMG_3074.jpg
 header_image_alt: ''
