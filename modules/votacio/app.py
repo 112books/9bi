@@ -366,6 +366,13 @@ button:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
 .geo-btn{display:block;width:100%;margin-top:.6rem;padding:.6rem 1rem;font-size:.92rem;
   font-weight:700;color:var(--primary);background:transparent;border:2px solid var(--tertiary)}
 .geo-btn:hover{border-color:var(--accent);filter:none}
+.geo-block{background:var(--entry);border:1px solid var(--border);border-left:4px solid var(--accent);
+  border-radius:var(--radius);padding:.9rem 1.1rem;margin:.6rem 0 0;font-size:.92rem}
+.geo-block strong{display:block;margin:0 0 .35rem;color:var(--primary)}
+.geo-block p{margin:.2rem 0 .5rem;color:var(--content)}
+.geo-block ul{margin:.2rem 0 0;padding-left:1.1rem;color:var(--content)}
+.geo-block li{margin:.25rem 0}
+button[disabled]{opacity:.55;cursor:not-allowed;filter:none}
 .msg{background:var(--entry);border:1px solid var(--border);border-left:4px solid var(--secondary);
   border-radius:var(--radius);padding:1rem 1.2rem;margin:0 0 1.4rem}
 .msg.ok{border-left-color:#2f9e44}
@@ -628,8 +635,10 @@ def make_vote_form(ed, works, lang, vot_token, csrf, include_geo, geo_js,
         "<p class=\"geo-status\" id=\"geo-status\" data-denied=\"%s\""
         " data-unavailable=\"%s\" data-timeout=\"%s\" data-insecure=\"%s\""
         " data-wait=\"%s\" data-ok=\"%s\" data-far=\"%s\" data-imprecis=\"%s\">%s</p>"
+        "<div class=\"geo-block\" id=\"geo-block\" hidden>"
+        "<strong>%s</strong><p>%s</p><ul><li>%s</li><li>%s</li></ul></div>"
         "<button type=\"button\" class=\"geo-btn\" id=\"geo-btn\">%s</button>"
-        "<button type=\"submit\">%s</button>"
+        "<button type=\"submit\" id=\"vote-btn\" data-blocked=\"%s\">%s</button>"
         "</form>"
         "<p class=\"note\">%s</p>"
         "<script>%s</script>")
@@ -651,7 +660,12 @@ def make_vote_form(ed, works, lang, vot_token, csrf, include_geo, geo_js,
         html.escape(i18n.get("geo_far_fmt", "").replace("%d", "%s"), quote=True),
         html.escape(i18n.get("geo_imprecis_fmt", "").replace("%d", "%s"), quote=True),
         html.escape(i18n.get("geo_wait", "")),
+        html.escape(i18n.get("geo_block_title", "")),
+        html.escape(i18n.get("geo_block_body", "")),
+        html.escape(i18n.get("geo_block_iphone", "")),
+        html.escape(i18n.get("geo_block_android", "")),
         html.escape(i18n.get("geo_btn", "")),
+        html.escape(i18n.get("geo_submit_blocked", "")),
         i18n.get("btn_vote", "Vota"),
         html.escape(i18n.get("vote_privacy_note", "")),
         geo_js)
@@ -663,7 +677,10 @@ GEO_JS = """
   var geo=document.getElementById('geo');
   var st=document.getElementById('geo-status');
   var btn=document.getElementById('geo-btn');
+  var blk=document.getElementById('geo-block');
+  var vbtn=document.getElementById('vote-btn');
   if(!geo) return;
+  var vlabel=vbtn?vbtn.textContent:'';
   var CFG={lat:parseFloat(form.getAttribute('data-lat')),
            lon:parseFloat(form.getAttribute('data-lon')),
            radi:parseFloat(form.getAttribute('data-radi'))};
@@ -679,12 +696,25 @@ GEO_JS = """
   }
   function say(msg,kind){ if(st){ st.textContent=msg||''; st.className='geo-status'+(kind?' geo-status--'+kind:''); } }
   function warn(msg){ say(msg,'warn'); }
+  /* Sense ubicació confirmada el vot no es pot registrar: el servidor el
+     rebutjaria (mode hard). Es bloqueja l'enviament i s'expliquen els passos
+     per activar-la, en comptes de deixar que l'usuari enviï i rebi un 403. */
+  function blocked(on){
+    if(blk) blk.hidden=!on;
+    if(vbtn){
+      vbtn.disabled=!!on;
+      var alt=vbtn.getAttribute('data-blocked');
+      vbtn.textContent=(on&&alt)?alt:vlabel;
+    }
+  }
   function ask(){
     if(window.isSecureContext===false || !navigator.geolocation){
       geo.value='insecure';
       warn(st && st.getAttribute('data-insecure'));
+      blocked(true);
       return;
     }
+    blocked(true);
     say(st && st.getAttribute('data-wait'),'wait');
     navigator.geolocation.getCurrentPosition(
       function(pos){
@@ -700,10 +730,12 @@ GEO_JS = """
         }else{
           say(st.getAttribute('data-ok').replace('%s', fmt(d)),'ok');
         }
+        blocked(false);
         if(btn) btn.style.display='none';
       },
       function(err){
         geo.value='none';
+        blocked(true);
         if(!st||!err) return;
         var m=st.getAttribute('data-denied');
         if(err.code===2) m=st.getAttribute('data-unavailable');
@@ -714,6 +746,15 @@ GEO_JS = """
     );
   }
   if(btn){ btn.addEventListener('click', ask); }
+  /* Xarxa de seguretat: si algú prem «Envia el vot» sense ubicació, no es fa
+     el POST; es mostra el bloc d'ajuda i es torna a demanar la ubicació. */
+  form.addEventListener('submit', function(ev){
+    if((geo.value||'').indexOf('ok;')!==0){
+      ev.preventDefault();
+      blocked(true);
+      ask();
+    }
+  });
   ask();
 })();
 """
