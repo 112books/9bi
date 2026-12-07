@@ -274,9 +274,12 @@ def try_float(v):
 
 
 def get_i18n(lang):
+    # L'ordre importa: primer el català (base) i després l'idioma triat, perquè
+    # cada clau es va sobreescrivint. Abans era al revés i el català, que és
+    # complet, tapava sempre l'es i l'en (la interfície no canviava mai).
     base = {}
-    for path in (os.path.join(MODULE_DIR, "i18n", f"{lang}.ini"),
-                 os.path.join(MODULE_DIR, "i18n", f"{DEFAULT_LANG}.ini")):
+    for path in (os.path.join(MODULE_DIR, "i18n", f"{DEFAULT_LANG}.ini"),
+                 os.path.join(MODULE_DIR, "i18n", f"{lang}.ini")):
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 for line in f:
