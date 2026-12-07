@@ -51,6 +51,15 @@ per a edicions que ho requereixin.
   l'«ubicació precisa» del telèfon; si es rebutja el vot, el missatge diu la
   distància real.
 - Idiomes: ca (per defecte), es, en — seleccionats per l'Accept-Language.
+  `get_i18n` carrega **primer el català com a base i després l'idioma triat**;
+  si s'inverteix l'ordre, el català (que és complet) tapa es i en.
+- **Sense ubicació no es vota (client)**: des del 2026-12-07, si el navegador
+  no ha donat la ubicació, el formulari **no s'envia**: el botó «Envia el vot»
+  queda inactiu i surt un bloc amb els passos per activar-la (iPhone i Android).
+  Motiu: entre l'1 i el 5 de desembre, **30 dels 44 POST** van acabar en 403 del
+  geofence perquè el navegador no donava cap ubicació. El servidor continua
+  rebutjant-ho pel seu compte (`mode_geo = hard`): el bloc és només la primera
+  barrera.
 
 ## Estructura
 
