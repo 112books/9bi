@@ -780,6 +780,12 @@ h1, h2, h3, h4, h5, h6 {
   bottom: max(1rem, env(safe-area-inset-bottom));
   z-index: 100;
   width: min(560px, calc(100vw - 1.6rem));
+  border: 1px solid var(--border);
+  border-left: 4px solid #e03131;
+  border-radius: var(--radius);
+  background: var(--entry);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
   transform: translate(calc(-50% - 105vw), 0);
   opacity: 0;
   visibility: hidden;
@@ -799,13 +805,24 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   align-items: center;
   gap: 1rem;
-  padding: 0.9rem 2.6rem 0.9rem 1rem;
-  border: 1px solid var(--border);
-  border-left: 4px solid #e03131;
-  border-radius: var(--radius);
-  background: var(--entry);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  padding: 0.9rem 2.6rem 0.75rem 1rem;
   color: var(--primary);
+}
+.avis-concurs-vot {
+  margin: 0;
+  padding: 0.55rem 2.6rem 0.7rem 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: var(--secondary);
+}
+.avis-concurs-vot-label {
+  display: inline-block;
+  margin-right: 0.25rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #e03131;
 }
 .avis-concurs-logo {
   flex: none;
@@ -909,6 +926,10 @@ h1, h2, h3, h4, h5, h6 {
   }
   .avis-concurs-dates {
     font-size: 0.82rem;
+  }
+  .avis-concurs-vot {
+    padding: 0.5rem 2.4rem 0.65rem 0.8rem;
+    font-size: 0.8rem;
   }
   .avis-concurs-tab {
     gap: 0.4rem;

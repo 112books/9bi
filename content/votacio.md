@@ -27,7 +27,7 @@ sitemap:
 <li><strong>Prem «Envia el vot»</strong> i ja està. Et sortirà un avís de confirmació.</li>
 </ol>
 
-<p class="cartell-foot">Votació oberta de l'1 al 15 de desembre de 2026. El vot és anònim i, des de cada telèfon, només es pot votar un cop cada fotografia. El premi es lliura el divendres 18 de desembre a les 19 h, al Casal de Barri de Prosperitat. Organitzen 9 Barris Imatge i el Casal de Barri de Prosperitat.</p>
+<p class="cartell-foot">Votació oberta de l'1 al 15 de desembre de 2026. El vot és anònim i, des de cada telèfon, només es pot votar un cop cada fotografia. El premi es lliura el divendres 18 de desembre a les 20 h, al Casal de Barri de Prosperitat. Organitzen 9 Barris Imatge i el Casal de Barri de Prosperitat.</p>
 
 <p class="cartell-actions"><button type="button" class="concurs-print" data-concurs-print>Imprimir el cartell</button></p>
 
