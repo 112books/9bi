@@ -28,6 +28,10 @@ __pycache__/
 .idea/
 .vscode/
 
+# Clon del repositori privat de documentació interna (112books/9bi-intern)
+# Viu aquí per tenir-lo a mà, però el contingut no ha d'entrar mai al repo públic.
+/intern/
+
 # Secrets i credencials (mai al repo; auditoria 2026-09-25)
 /.tokens/
 .env
