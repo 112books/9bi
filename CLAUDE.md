@@ -116,6 +116,7 @@ static/stats/                   # dashboard /stats/ (Chart.js + analytics.json, 
 data/membres/                   # un fitxer .yml per membre (autor, nom, malnom, web, instagram, actiu)
 data/popular.json               # top visites (generat per goatcounter_popular.py)
 data/comentaris/                # comentaris aprovats (JSON per post, creats via API GitHub)
+intern/                         # clon local del repo PRIVAT 112books/9bi-intern (documentació interna; a .gitignore)
 gestio/SESSIONSLOG.md           # historial detallat de sessions
 gestio/RECERCA.md               # recerca: fotògrafs de NB, cronologia concurs Cordoncillo
 .github/workflows/deploy.yml    # CI/CD: push a main + cron cada 6 h

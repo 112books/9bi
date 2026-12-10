@@ -3,6 +3,26 @@
 Notes detallades de les sessions de treball, des del 2026-09-17.
 Per a l'estat actual i la configuració del projecte, vegeu [`CLAUDE.md`](../CLAUDE.md).
 
+## Sessió 2026-12-10 — Documents de l'Escola Massana, acord dels trofeus i avís del vot
+
+- **Punt de partida**: `main` al dia amb `github/main`.
+- **Repositoris**: `112books/9bi` és **públic** i `112books/9bi-intern` **privat**. Per tenir els documents confidencials a mà i accessibles des de qualsevol lloc, el repo privat es **clona dins del projecte a `intern/`** i `/intern/` s'afegeix al `.gitignore` del repo públic (commit `2d3a9a87c7`): així el contingut no pot entrar mai al repo públic.
+- **Projecte Massana**: carpeta `concurs/trofeus-massana/` al repo privat amb l'índex i els documents. El briefing confirma **4 trofeus** (Blanc i negre, Color, Premi del públic i Tema anual), **500 €** per a les 4 unitats, placa de **80 × 30 mm**, suma de dimensions ≤ 500 mm i calendari **30/03–30/04/2027**, amb la presentació de propostes el 30 d'abril.
+- **Acord**: dubte de base: 9 Barris Imatge porta el projecte però no té NIF; **PECA2** aporta la part econòmica i fa les gestions (NIF **G-64781123**, Pç. Àngel Pestaña s/n, 08016 Barcelona). **Correu enviat** a Jaume Mendieta el 10/12 a les 8:15 (desat literalment a `2026-12-10-correu-enviat-entitat-signant.md`) amb la pregunta de quina entitat ha de signar i la proposta de **seguiment fotogràfic** del procés. Pendent la resposta.
+- **Avís flotant** (commit `a4943c6372`): una sola targeta amb les dues informacions, el lliurament del 18/12 a les 20 h + concert i el recordatori del **vot del públic amb QR fins al 15/12**, sense enllaçar al cartell. La caixa passa a `.avis-concurs` i el bloc del vot queda a dins. També es corregeix l'hora de `/concurs/votacio/` (deia 19 h). Verificat al build i en línia.
+- **Votació**: **31 vots** i 31 dispositius, 10 obres; obra 15 (7), 30 (6), 22 i 32 (5). Cap vot el 10/12.
+- **Registre horari**: `.taques/2026-12-08.md` i `.taques/2026-12-10.md`.
+
+---
+
+## Sessió 2026-12-08 — Estat de la votació i diagnòstic dels 403
+
+- **Consulta de vots**: 25 vots de 25 dispositius i 10 obres; 207 visites de 118 dispositius. Els 6 intents del dia van donar **403 de geofence** (distància en km), no del bloc de geolocalització: la pàgina de rebuig reproduïda fa 8.854 octets en català (7,6 km) i 8.875 en castellà, mentre que el missatge de «sense ubicació» en fa 9.038.
+- **Resum diari per Telegram**: es va plantejar un `resum_vots.py` amb el bot existent; l'usuari va decidir **no automatitzar-ho** i fer-ho manualment.
+- **Registre horari**: `.taques/2026-12-08.md`.
+
+---
+
 ## Sessió 2026-12-01 — T-01 tancada i votació oberta
 
 - **Calendari dels premis aclarit**: el **16/12** es decideix el guanyador i el **18/12** és el lliurament de premis + actuació. La web, el post, el `.ics` i el cartell ja diuen 18, així que no es canvia res.
