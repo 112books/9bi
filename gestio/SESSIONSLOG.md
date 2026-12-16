@@ -379,3 +379,18 @@ Per a l'estat actual i la configuració del projecte, vegeu [`CLAUDE.md`](../CLA
 - **Cobertura**: 2.836 de 3.023 posts generats amb l'enllaç (2.841 tenen portada i àlbum; la resta, portada amagada o album_url buit).
 - **Verificat**: build net (6.620 pàgines); mostra creuada de 60 fitxers amb àlbum (tots amb enllaç) i 40 amb portada sense àlbum (cap enllaç). Nota: els album_url mal formats heretats de Blogger (~27 amb cometes o espais) ja generaven enllaços trencats al botó; no s'hi ha tocat.
 - **Desplegament i tancament** (2026-12-06 20:24): commits `ed8f7ec61b` (enllaç), `609ee2f4e2` (docs) i `5968c54b51` (avís hover); runs de CI 47688569495 i 47690699554, tots dos `success`; comprovat a https://9barrisimatge.org/2013/03/making-off-exposicio-10e-anys-de-sopes.html (enllaç, etiqueta i regla CSS desplegats). `main` local = `github/main`. Temps: 0h 42min, registrat a `.taques/9arrisimatge.org/2026-12-06.md`.
+
+---
+
+## Sessió 2026-12-16 — Tancament de la votació del públic (36è concurs)
+
+- **Petició de l'usuari**: «penso que tenim pendent tancar la votació».
+- **Estat real comprovat per SSH**: el vot s'havia tancat sol per dates el 15/12 a les 23:59:59 (`data_fi`, i la pàgina pública ja deia que no estava activa), però l'edició continuava amb `tancada = 0` i `tancada_a` buit: el botó «Tanca la votació» no s'havia premut mai.
+- **Tancament** (16/12, 15:37 CET): còpies `data.db-pre-tancament-20261216.bak` i `config.ini-pre-tancament-20261216.bak`; export CSV signat (`X-Content-SHA256: 22f8559464b7df98…`); `POST /admin/tancar` → `tancada = 1`, `tancada_a = 2026-12-16 14:37:11` (irreversible). Després de tancar: `/health` 200, la pàgina de vot diu «La votació està tancada», 58 vots intactes.
+- **Recompte final**: **58 vots**, tots digitals (0 en paper), 58 dispositius, **16 obres de 100 amb vots**, **0 anomalies** (`tools/audit.py`); del 01/12 11:21 al 15/12 20:30. **Guanyadora del Premi del Públic: obra 015, 21 vots** (després 030 amb 7, 022 amb 6, 032 amb 5, 003 amb 4).
+- **Desat al repo privat** `112books/9bi-intern` (commit `fd62818`, `concurs/votacio-2026/`): `_index.md`, `recompte-2026-12-16.md` (rànquing, vots per dia, 403), `tally-20261216.txt`, `audit-20261216.txt`, `vots-export-20261216.csv` i l'esborrany `2026-12-16-missatge-a-ru.md` (guanyador + resum + llistat de més a menys vots) per enviar al Casal.
+- **T-35 tancada**: 403 al `serve.log` = 71 en total (25 de les proves de setembre); 46 durant la votació, l'últim el 12/12; cap el 13, 14 ni 15, i els vots pugen de 14 (07/12) a 58.
+- **Web** (textos aprovats per l'usuari, commit `e8c5ecef8`): `content/votacio.md` amb l'avís «La votació del públic ja està tancada. Gràcies a tothom qui hi ha participat!» (classe existent `.cartell-lead`) i el peu en passat («Votació tancada el 15 de desembre de 2026… només es podia votar un cop», que tanca **T-37**: el sistema és un vot per dispositiu); `layouts/_partials/avis-concurs.html` sense el bloc «Vot del públic». Verificat amb build net (6.631 pàgines), en viu i amb el workflow de GitHub Pages en `success`.
+- **Notes**: el login del panell dóna 401 si les galetes es fan servir sobre http (la cookie surt amb `Secure`): cal enviar la capçalera `Cookie` a mà. El CSS `.avis-concurs-vot` queda sense ús (no s'ha tret). El `config.ini` encara porta `data_inici = 2026-11-30T00:00:00` de la prova del 30/11; amb la votació tancada ja no té cap efecte. L'article amb els guanyadors es publica després del lliurament del 18/12, segons el procediment.
+- **Temps**: ~1 h 05 min, registrat a `.taques/2026-12-16.md`.
+
