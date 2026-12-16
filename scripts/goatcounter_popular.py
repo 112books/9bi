@@ -56,7 +56,9 @@ def parse_hits(hits, top=10):
 def fetch_top_pages(days: int, api_key: str, top: int = 10):
     """Mateix endpoint JSON que scripts/fetch_9bi_analytics.py (el que funciona
     per a /stats/). L'antic /stats/pages?as=csv no existeix i donava 400."""
-    end = date.today()
+    # /stats/hits tracta "end" com a exclusiu: amb end=avui el dia d'avui no
+    # surt mai. Es demana fins a l'endemà.
+    end = date.today() + timedelta(days=1)
     start = date.today() - timedelta(days=days)
     url = (f"{API}/hits?start={start.isoformat()}&end={end.isoformat()}"
            f"&limit=100")

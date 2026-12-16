@@ -9,7 +9,8 @@ dashboard /stats/ (GoatCounter).
 
 Adaptat de goatcounter-dashboard (scripts/fetch_goatcounter_analytics.py),
 amb:
-  - end = avui (GoatCounter 9bi no retorna under end=ahir)
+  - end = demà a /stats/hits i /stats/total (allà el paràmetre és exclusiu:
+    amb end=avui el dia d'avui no surt mai) i end = avui a les llistes per dia
   - trànsit directe (ref_scheme "o") etiquetat com a "Directe"
   - zero dependències (standard library, urllib)
 """
@@ -81,10 +82,17 @@ def fetch_analytics(token, days=365):
     now = datetime.now(timezone.utc)
     end = now.strftime("%Y-%m-%d")
     start = (now - timedelta(days=days)).strftime("%Y-%m-%d")
+    # GoatCounter tracta el paràmetre "end" de dues maneres: a /stats/hits i
+    # /stats/total és EXCLUSIU (compara marques de temps senceres, o sigui que
+    # end=avui deixa fora el dia d'avui), mentre que a les llistes per dia
+    # (browsers, systems, sizes, locations, toprefs) és INCLUSIU. Per això els
+    # dies i el total es demanen amb end = demà; la resta, amb end = avui.
+    end_dies = (now + timedelta(days=1)).strftime("%Y-%m-%d")
     params = {"start": start, "end": end, "limit": 50}
+    params_dies = {"start": start, "end": end_dies, "limit": 50}
 
     try:
-        hits_raw = gc_get(token, "hits", params).get("hits", [])
+        hits_raw = gc_get(token, "hits", params_dies).get("hits", [])
     except Exception as exc:
         print(f"WARN: GoatCounter hits fetch failed: {exc}", file=sys.stderr)
         hits_raw = []
@@ -134,7 +142,7 @@ def fetch_analytics(token, days=365):
 
     total_data = {}
     try:
-        total_data = gc_get(token, "total", {"start": start, "end": end}) or {}
+        total_data = gc_get(token, "total", {"start": start, "end": end_dies}) or {}
     except Exception as exc:
         print(f"WARN: /stats/total failed: {exc}", file=sys.stderr)
 
