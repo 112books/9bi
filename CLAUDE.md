@@ -119,7 +119,7 @@ data/comentaris/                # comentaris aprovats (JSON per post, creats via
 intern/                         # clon local del repo PRIVAT 112books/9bi-intern (documentació interna; a .gitignore)
 gestio/SESSIONSLOG.md           # historial detallat de sessions
 gestio/RECERCA.md               # recerca: fotògrafs de NB, cronologia concurs Cordoncillo
-.github/workflows/deploy.yml    # CI/CD: push a main + cron cada 6 h
+.github/workflows/deploy.yml    # CI/CD: push a main + cron cada hora
 .taques/TASQUES.md              # font única de tasques pendents
 ```
 
@@ -152,7 +152,7 @@ gestio/RECERCA.md               # recerca: fotògrafs de NB, cronologia concurs 
 
 ## CI/CD (`.github/workflows/deploy.yml`)
 
-- Trigger: **push a `main`** + cron `0 */6 * * *` (cada 6 h per refrescar /stats/) + `workflow_dispatch`
+- Trigger: **push a `main`** + cron `0 * * * *` (cada hora, per refrescar /stats/ i /mes-visitats/; des del 2026-12-16) + `workflow_dispatch`
 - Steps: checkout → Hugo 0.164.0 → `cms_config_json.py` (pip `pyyaml`) → `actualitza_recompte.py` → `portades_miniatures.py` (pip `pillow`) → `fetch_9bi_analytics.py` (si `GOATCOUNTER_API_KEY`) → `goatcounter_popular.py` → `hugo --minify --environment production` → deploy GitHub Pages → commit de `CLAUDE.md`, `static/admin/config.yml`, `content/posts` i `static/images/covers` (si han canviat)
 - **Recompte automàtic** (2026-10-25): `scripts/actualitza_recompte.py` reescriu la línia «Posts actuals» de `CLAUDE.md` i les mencions «N posts» (`CLAUDE.md` + comentari de `static/admin/config.yml`). El CI el passa a cada publicació i desa el resultat amb `GITHUB_TOKEN` (step `continue-on-error`, que no torna a disparar el workflow; fa `pull --rebase` si el CMS ha publicat mentrestant).
 - **Avisos no bloquejants**: Node.js 20 obsolet a les accions; `ubuntu-latest` migrarà a Ubuntu 26 el 19/10/2026. (T-21 pendent: SHA-pin de les accions.)
