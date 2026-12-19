@@ -5,7 +5,7 @@ year: '2026'
 slug: 2026-12-18-lliurament-de-premis-de-la-36a-edició-del-concurs-fotogràfic-josep-antón-cordoncillo
 author: Joan "Linux" Martínez i Serres
 cover:
-  image: /images/DSCF0107.jpg
+  image: /images/covers/6a542cc056e9da61.webp
   alt: Els guanyadors de la 36a edició del Concurs Fotogràfic Josep Antón Cordoncillo
 header_image: /images/DSCF0139.jpg
 header_image_alt: Lola & Wolfi Rhythm and Blues + Luichi a l'actuació per la 36a edició del Concurs Fotogràfic Josep Antón Cordoncillo
