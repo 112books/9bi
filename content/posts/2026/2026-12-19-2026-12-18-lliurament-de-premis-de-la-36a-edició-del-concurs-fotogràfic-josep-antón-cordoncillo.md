@@ -5,10 +5,10 @@ year: '2026'
 slug: 2026-12-18-lliurament-de-premis-de-la-36a-edició-del-concurs-fotogràfic-josep-antón-cordoncillo
 author: Joan "Linux" Martínez i Serres
 cover:
-  image: /images/covers/6a542cc056e9da61.webp
+  image: /images/DSCF0107.jpg
   alt: Els guanyadors de la 36a edició del Concurs Fotogràfic Josep Antón Cordoncillo
-header_image: /images/DSCF0107.jpg
-header_image_alt: Els guanyadors de la 36a edició del Concurs Fotogràfic Josep Antón Cordoncillo
+header_image: /images/DSCF0139.jpg
+header_image_alt: Lola & Wolfi Rhythm and Blues + Luichi a l'actuació per la 36a edició del Concurs Fotogràfic Josep Antón Cordoncillo
 pinned: false
 album_url: https://photos.app.goo.gl/9fDLo4Vv5qvxiqvP9
 videos: []
@@ -26,7 +26,7 @@ seoTitle: Lliurament de premis del 36è Concurs Fotogràfic Josep Antón Cordonc
 description: 9BarrisImatge celebra el lliurament de premis del 36è Concurs Fotogràfic Josep Antón Cordoncillo al Casal de Barri de la Prosperitat.
 ---
 
-![Jaume Charles Bernis - Guanyador de la categoria Color ](/images/JAUME_COLORTEMALLIURE.JPG.jpg "Jaume Charles Bernis - Guanyador de la categoria Color ")
+![Jaume Charles Bernis - Guanyador de la categoria Color](/images/JAUME_COLORTEMALLIURE.JPG.jpg "Jaume Charles Bernis - Guanyador de la categoria Color")
 
 ![Ana Bel García Esteban - Guanyadora  de la categoria Blanc i negre](/images/Ana%20Bel%20Garcia_bn.jpg "Ana Bel García Esteban - Guanyadora  de la categoria Blanc i negre")
 
@@ -47,7 +47,7 @@ Enhorabona a les persones guanyadores d’aquesta edició!
 - **Arran de terra** · Cristian Rodríguez Fernández
 - **Premi del públic** · Miguel Ángel Benito García
 
-A 9BarrisImatge ens agrada que la fotografia dialogui amb altres disciplines artístiques. Per això ens va fer tanta il·lusió comptar amb l’actuació de **Lola & Wolfi Rhythm and Blues + Luichi**, que van complementar perfectament la vetllada amb música en directe.
+A 9BarrisImatge ens agrada que la fotografia dialogui amb altres disciplines artístiques. Per això ens va fer tanta il·lusió comptar amb l’actuació de [**Lola & Wolfi Rhythm and Blues + Luichi**](https://www.instagram.com/javierwoolfi/), que van complementar perfectament la vetllada amb música en directe.
 
 Gràcies al nostre estimat [Casal de Barri de la Prosperitat,](https://www.casalprospe.org/) que ens acull i ens dona suport, i molt especialment al nostre «enllaç» Ru, per la seva infinita paciència.
 
