@@ -57,14 +57,14 @@ Quatre categories: A) Fotògrafs de Nou Barris · B) Fotògrafs que han document
 
 | Any | Núm | Tema C | Fets destacats | Guanyadors/guanyadores |
 |---|---|---|---|---|
-| 2026 | XXXVI | «Arran de terra» | En curs | — |
-| 2025 | XXXV | «Peus» | Concert Dani Roto; bases digitals (JPEG ≥4 MB, prohibició IA) | — |
-| 2024 | XXXIV | «Mirades» | Concert Jo Solana Trio; «homenatge al membre fundador» | — |
+| 2026 | XXXVI | «Arran de terra» | Vot del públic amb codi QR per primera vegada; concert de Lola & Woolfi Rhythm and Blues + Luchi al lliurament (18/12) | Cordoncillo: Cristian Rodríguez Fernández; Color: Jaume Charles Bernis; Blanc i negre: Ana Bel García Esteban; Vot del públic: Miguel Ángel Benito García |
+| 2025 | XXXV | «Peus» | Concert Dani Roto; bases digitals (JPEG ≥4 MB, prohibició IA) | Cordoncillo: Laura Caraballo Sánchez; Color: Xavier Estany Salas; Blanc i negre: Paula Charles Esteve; Vot del públic: Miguel Ángel Benito García |
+| 2024 | XXXIV | «Mirades» | Concert Jo Solana Trio; «homenatge al membre fundador» | Cordoncillo: Cristian Rodríguez Fernández; Color: Gloria Martín Martínez; Blanc i negre: Jaume Charles Bernis; Vot del públic: Miguel Ángel Benito |
 | 2023 | XXXIII | «Petó» | 23 participants, 52 fotografies; concert Sweet Marta & Johnny Bigstone | — |
 | 2022 | XXXII | «Menjar» | 54 fotos; concert Daniel Higiénico | — |
-| 2021 | XXXI | «Vacances, temps lliure» | | Cordoncillo: Cristian Rodríguez («El despertador») |
+| 2021 | XXXI | «Vacances, temps lliure» | | Color: Carles Verdú; Blanc i negre: Jaume Charles («la cara de la nena»); Cordoncillo: Cristian Rodríguez («El despertador»); Vot del públic: Iozsef Kiss («el castell») |
 | 2020 | — | — | **No celebrat** (COVID, tancament Casal) | — |
-| 2019 | XXX | «Jubilats» | Entrega 23/12; 100 € per categoria; premi del públic | Joanna Chichelnitzky (color) |
+| 2019 | XXX | «Jubilats» | Entrega 23/12; 100 € per categoria; premi del públic | Color: Joanna Chichelnitzky; resta pendent de documentar |
 | 2018 | XXIX | — | | — |
 | 2017 | XXVIII | «Les llibertats» | | — |
 | 2016 | XXVII | — | | — |

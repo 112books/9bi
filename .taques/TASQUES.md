@@ -43,6 +43,7 @@ Prioritats: 🔴 crític · 🟠 abans de l'exposició · 🟡 quan puguem · �
 
 | Data | ID | Tasca | Temps | Commit |
 |---|---|---|---|---|
+| 19/12 | — | **Pendents resolts i /concurs/ amb els guanyadors per defecte**: pestanya «Guanyadors» primera i oberta en entrar (6 pestanyes: Guanyadors, L'edició 2027, L'edició 2026, El vot del públic, Història del concurs, Els trofeus); pestanya nova «L'edició 2027» amb l'avís («Propera edició · 2027» + «Aviat prepararem la 37a edició…»); pestanya «El vot del públic» i eyebrow del 2026 en passat; `gestio/RECERCA.md` amb els guanyadors de 2026, 2025, 2024, 2021 i 2019 a la cronologia. El CSS `.avis-concurs*` es queda (decisió de l'usuari) | ~40 min | `f7855cf81e` |
 | 19/12 | — | **El 36è concurs passa a l'històric i fora l'avís flotant**: treta la crida `{{ partial "avis-concurs.html" . }}` de `layouts/baseof.html` (el partial i el CSS `.avis-concurs*` es queden per a la propera edició); bloc nou **2026 · XXXVI edició** a la pestanya *Guanyadors* de `/concurs/` amb la taula de guanyadors i les 4 fotos convertides a WebP ≤ 1600 px a `/images/concurs/`; fila 2026 de la taula «Història del concurs» amb enllaços als articles dels guanyadors i del lliurament. Verificat amb build net i navegador real | ~35 min | `472a38ccec` |
 | 16/12 | — | **Tancament de la votació del públic del 36è concurs**: còpies de `data.db` i `config.ini`, export CSV signat, `/admin/tancar` (`tancada = 1`, `tancada_a = 2026-12-16 14:37:11`) i verificació posterior (`/health` 200, cap vot nou). Recompte: **58 vots** (0 en paper), 58 dispositius, 16 obres, **0 anomalies**; guanyadora **l'obra 015 amb 21 vots**. Desat al repo privat (`concurs/votacio-2026/`, commit `fd62818`) amb l'esborrany del missatge a en Ru | ~35 min | (servidor) |
 | 16/12 | — | **Web: el cartell i l'avís flotant deixen de convidar a votar**: `/concurs/votacio/` diu «La votació del públic ja està tancada» i el peu passa a passat («Votació tancada el 15 de desembre de 2026»); l'avís flotant (`layouts/_partials/avis-concurs.html`) perd el bloc «Vot del públic» i queda només amb el lliurament de premis i concert del 18/12. Verificat en viu | ~15 min | `e8c5ecef8` |
@@ -130,7 +131,7 @@ Els dies anteriors al 25/09 només tenen el total al registre diari (el detall h
 
 | Data | Temps | Registre |
 |---|---|---|
-| 19/12 | ~35 min (històric dels guanyadors ~20 min, avís flotant ~10 min, registre ~5 min) | [2026-12-19.md](2026-12-19.md) |
+| 19/12 | ~1 h 10 min (guanyadors a l'històric i avís flotant ~35 min; guanyadors per defecte, pestanya 2027 i pendents ~40 min) | [2026-12-19.md](2026-12-19.md) |
 | 01/12 | ~20 min (calendari dels premis i tancament de T-01 ~15 min, obertura de la votació per a la prova ~5 min) | [2026-12-01.md](2026-12-01.md) |
 | 30/11 | ~2 h 15 min (diagnòstic de la votació ~25 min, full per a en Ru ~20 min, cartell QR en PDF ~25 min, protocol del muntatge ~10 min, numeració 1–100 i obertura ~20 min, fita de l'1/12 en gris ~15 min, vot del públic en present ~10 min, tancament i documentació final ~15 min) | [2026-11-30.md](2026-11-30.md) |
 | 15/11 | ~5 h 30 min (alta d'editor ~1 h, diagnòstic del token ~40 min, guia ~40 min, filtre per autor ~1 h 30 min, audit de portades ~15 min, miniatures automàtiques ~50 min, RustDesk i neteja ~25 min) | [2026-11-15.md](2026-11-15.md) |

@@ -3,6 +3,18 @@
 Notes detallades de les sessions de treball, des del 2026-09-17.
 Per a l'estat actual i la configuració del projecte, vegeu [`CLAUDE.md`](../CLAUDE.md).
 
+## Sessió 2026-12-19 (v2) — Pendents resolts, guanyadors per defecte i avís de l'edició 2027
+
+- **Petició de l'usuari**: «fes els pendents» i, a `/concurs/`, que els guanyadors surtin directament i fer constar que aviat es prepararà l'edició 2027.
+- **Decisions de l'usuari**: (1) la pestanya «Guanyadors» passa a ser la primera i la que surt oberta; (2) pestanya nova «L'edició 2027» amb l'avís i es manté «L'edició 2026» en passat (6 pestanyes); (3) text de l'avís: eyebrow «Propera edició · 2027» + «Aviat prepararem la 37a edició del Concurs Fotogràfic Josep Antón Cordoncillo. Aquí hi publicarem les bases i les dates quan es coneguin.»; (4) el CSS `.avis-concurs*` es queda.
+- **`/concurs/`** (commit `f7855cf81e`): `view-guanyadors` amb `checked` i primera pestanya; ordre de pestanyes: Guanyadors, L'edició 2027, L'edició 2026, El vot del públic, Història del concurs, Els trofeus; secció nova `#concurs-2027` (eyebrow, títol de la 37a edició i el paràgraf aprovat); `#concurs-2026` amb l'eyebrow «Edició 2026» (abans «Edició en curs · 2026»); pestanya «El vot del públic» en passat («Com funcionava», «es va fer», «calia», «va ser de 100 €», «es va recollir…»); dues regles CSS noves per a `view-2027` seguint les existents.
+- **`gestio/RECERCA.md`**: cronologia amb els guanyadors de 2026 (Cordoncillo: Cristian Rodríguez Fernández; Color: Jaume Charles Bernis; Blanc i negre: Ana Bel García Esteban; Vot del públic: Miguel Ángel Benito García), 2025, 2024, 2021 i 2019, i els fets del 2026; tot tret del que ja consta a `/concurs/`, sense recerca nova.
+- **Verificació**: `hugo --minify` net; navegador real: 6 pestanyes en l'ordre previst, Guanyadors oberta per defecte amb el bloc 2026 i les 4 fotos carregades, L'edició 2027 amb l'eyebrow i el text, L'edició 2026 amb «Edició 2026», El vot del públic en passat; 0 errors de consola i 0 peticions fallides.
+- **Pendent anotat**: el cartell `/concurs/votacio/` encara és en present («la fotografia més votada … guanya 100 €», «El premi es lliura el divendres 18 de desembre»); no s'hi ha tocat (fora de l'abast aprovat).
+- **Temps**: ~40 min, registrat a `.taques/2026-12-19.md`.
+
+---
+
 ## Sessió 2026-12-19 — El 36è concurs passa a l'històric i es retira l'avís flotant
 
 - **Petició de l'usuari**: després de publicar l'article dels guanyadors del 36è concurs, treure el pop-up i documentar els guanyadors (noms, categoria i fotografia) a l'històric.
