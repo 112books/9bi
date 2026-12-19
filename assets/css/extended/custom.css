@@ -1525,8 +1525,9 @@ h1, h2, h3, h4, h5, h6 {
 .concurs-view {
   display: none;
 }
-#view-2026:checked ~ .concurs-viewlist [for="view-2026"],
 #view-guanyadors:checked ~ .concurs-viewlist [for="view-guanyadors"],
+#view-2027:checked ~ .concurs-viewlist [for="view-2027"],
+#view-2026:checked ~ .concurs-viewlist [for="view-2026"],
 #view-historia:checked ~ .concurs-viewlist [for="view-historia"],
 #view-trofeus:checked ~ .concurs-viewlist [for="view-trofeus"],
 #view-vot:checked ~ .concurs-viewlist [for="view-vot"] {
@@ -1534,8 +1535,9 @@ h1, h2, h3, h4, h5, h6 {
   border-color: #e03131;
   color: #fff;
 }
-#view-2026:checked ~ #concurs-2026,
 #view-guanyadors:checked ~ #concurs-guanyadors,
+#view-2027:checked ~ #concurs-2027,
+#view-2026:checked ~ #concurs-2026,
 #view-historia:checked ~ #concurs-historia,
 #view-trofeus:checked ~ #concurs-trofeus,
 #view-vot:checked ~ #concurs-vot {

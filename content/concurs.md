@@ -10,20 +10,32 @@ page_bg: "/images/concurs/concurs-bg.webp"
 El **Concurs Fotogràfic Josep Antón Cordoncillo** és el concurs anual de fotografia que coorganitza [9 Barris Imatge](https://9barrisimatge.org/) juntament amb el [Casal de barri de Prosperitat](https://www.casalprospe.org) amb l'objectiu de promoure la mirada fotogràfica sobre el barri, la seva gent i la seva vida.
 
 <div class="concurs">
-<input type="radio" name="concurs-view" id="view-2026" class="concurs-view-radio" checked>
-<input type="radio" name="concurs-view" id="view-historia" class="concurs-view-radio">
-<input type="radio" name="concurs-view" id="view-guanyadors" class="concurs-view-radio">
-<input type="radio" name="concurs-view" id="view-trofeus" class="concurs-view-radio">
+<input type="radio" name="concurs-view" id="view-guanyadors" class="concurs-view-radio" checked>
+<input type="radio" name="concurs-view" id="view-2027" class="concurs-view-radio">
+<input type="radio" name="concurs-view" id="view-2026" class="concurs-view-radio">
 <input type="radio" name="concurs-view" id="view-vot" class="concurs-view-radio">
+<input type="radio" name="concurs-view" id="view-historia" class="concurs-view-radio">
+<input type="radio" name="concurs-view" id="view-trofeus" class="concurs-view-radio">
 <div class="concurs-viewlist" role="tablist">
+<label for="view-guanyadors" class="concurs-viewtab" role="tab">Guanyadors</label>
+<label for="view-2027" class="concurs-viewtab" role="tab">L'edició 2027</label>
 <label for="view-2026" class="concurs-viewtab" role="tab">L'edició 2026</label>
 <label for="view-vot" class="concurs-viewtab" role="tab">El vot del públic</label>
-<label for="view-guanyadors" class="concurs-viewtab" role="tab">Guanyadors</label>
 <label for="view-historia" class="concurs-viewtab" role="tab">Història del concurs</label>
 <label for="view-trofeus" class="concurs-viewtab" role="tab">Els trofeus</label>
 </div>
+<section class="concurs-view" id="concurs-2027">
+<p class="concurs-eyebrow">Propera edició · 2027</p>
+<h2 class="concurs-title">
+37a edició<br>
+Concurs fotogràfic<br>
+Josep Antón Cordoncillo<br>
+de 9 Barris Imatge
+</h2>
+<p>Aviat prepararem la 37a edició del Concurs Fotogràfic Josep Antón Cordoncillo. Aquí hi publicarem les bases i les dates quan es coneguin.</p>
+</section>
 <section class="concurs-view" id="concurs-2026">
-<p class="concurs-eyebrow">Edició en curs · 2026</p>
+<p class="concurs-eyebrow">Edició 2026</p>
 <h2 class="concurs-title">
 36 Edició<br>
 Concurs fotogràfic<br>
@@ -143,18 +155,18 @@ de 9 Barris Imatge
 <section class="concurs-view concurs-vot" id="concurs-vot">
 <h2>El vot del públic</h2>
 <p>Dins del concurs hi ha un <strong>premi especial del públic</strong>: una distinció que no decideix el jurat, sinó que es lliura directament a la fotografia que rebi més vots de les persones que visiten l'exposició.</p>
-<p>En aquesta edició el vot del públic es fa amb un <strong>sistema digital de votació</strong>, transparent i segur, per evitar possibles fraus que en alguna ocasió hem sospitat.</p>
-<h3>Com funciona</h3>
+<p>En aquesta edició el vot del públic es va fer amb un <strong>sistema digital de votació</strong>, transparent i segur, per evitar possibles fraus que en alguna ocasió hem sospitat.</p>
+<h3>Com funcionava</h3>
 <ul>
-<li>Per votar cal <strong>anar al Casal de Barri de Prosperitat</strong> durant els dies d'exposició.</li>
-<li>A l'exposició hi ha un <strong>únic codi QR</strong>, ben visible, per escanejar amb la càmera del mòbil.</li>
-<li>Cada fotografia exposada portarà <strong>el seu número</strong> ben visible al costat de l'obra.</li>
-<li>En obrir-se la pàgina del QR, cal <strong>indicar el número de la fotografia</strong> que es vol votar.</li>
-<li>Cal <strong>permetre la ubicació</strong> al mòbil: el sistema comprova que ets a menys de 500 m del Casal. Si obres el QR des d'Instagram o WhatsApp, sovint la ubicació queda bloquejada; obre'l amb la càmera o amb el navegador del telèfon.</li>
-<li>El sistema guarda el vot de forma <strong>anònima</strong> i només permet <strong>un vot per dispositiu</strong>, que no es pot canviar un cop enviat, per garantir la transparència en el recompte.</li>
+<li>Per votar calia <strong>anar al Casal de Barri de Prosperitat</strong> durant els dies d'exposició.</li>
+<li>A l'exposició hi havia un <strong>únic codi QR</strong>, ben visible, per escanejar amb la càmera del mòbil.</li>
+<li>Cada fotografia exposada portava <strong>el seu número</strong> ben visible al costat de l'obra.</li>
+<li>En obrir-se la pàgina del QR, calia <strong>indicar el número de la fotografia</strong> que es volia votar.</li>
+<li>Calia <strong>permetre la ubicació</strong> al mòbil: el sistema comprovava que eres a menys de 500 m del Casal. Si obries el QR des d'Instagram o WhatsApp, sovint la ubicació quedava bloquejada; calia obrir-lo amb la càmera o amb el navegador del telèfon.</li>
+<li>El sistema guardava el vot de forma <strong>anònima</strong> i només permetia <strong>un vot per dispositiu</strong>, que no es podia canviar un cop enviat, per garantir la transparència en el recompte.</li>
 </ul>
 <h3>Premi del públic</h3>
-<p>El premi del públic serà de <strong>100 €</strong>, amb la votació oberta de l'1 al 15 de desembre de 2026. La fotografia més votada el recollirà al lliurament de premis del <strong>18 de desembre</strong>.</p>
+<p>El premi del públic va ser de <strong>100 €</strong>, amb la votació oberta de l'1 al 15 de desembre de 2026. La fotografia més votada es va recollir al lliurament de premis del <strong>18 de desembre</strong>.</p>
 <p class="concurs-print-link"><a href="{{< rel "/concurs/votacio/" >}}">Cartell amb el codi QR per a l'exposició</a></p>
 </section>
 <section class="concurs-view concurs-guanyadors" id="concurs-guanyadors">
