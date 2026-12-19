@@ -3,6 +3,20 @@
 Notes detallades de les sessions de treball, des del 2026-09-17.
 Per a l'estat actual i la configuració del projecte, vegeu [`CLAUDE.md`](../CLAUDE.md).
 
+## Sessió 2026-12-19 — El 36è concurs passa a l'històric i es retira l'avís flotant
+
+- **Petició de l'usuari**: després de publicar l'article dels guanyadors del 36è concurs, treure el pop-up i documentar els guanyadors (noms, categoria i fotografia) a l'històric.
+- **Punt de partida**: `main` 8 commits enrere de `github/main` (fast-forward net); publicats l'article dels guanyadors (CMS, `0d2027b48b`), la sessió del 16/12, el cron horari i els ajustos d'estadístiques. Recompte: **3.025 posts** i **24 fitxers** a `data/membres/`.
+- **Avís flotant** (commit `472a38ccec`): treta la crida `{{ partial "avis-concurs.html" . }}` de `layouts/baseof.html`. Decisió de l'usuari: es queden el partial `layouts/_partials/avis-concurs.html` i el CSS `.avis-concurs*` per a la propera edició.
+- **Guanyadors a l'històric** (mateix commit): bloc nou **2026 · XXXVI edició** davant del 2025 a la pestanya *Guanyadors* de `/concurs/` — Premi Cordoncillo · tema «Arran de terra» (Cristian Rodríguez Fernández), Color (Jaume Charles Bernis), Blanc i negre (Ana Bel García Esteban) i Vot del públic (Miguel Ángel Benito García), amb la mateixa taula i galeria que les edicions anteriors. Les 4 fotos de l'article convertides a WebP ≤ 1600 px a `/images/concurs/` amb el patró del 2025: `2026-a-arran-de-terra.webp` (1600×1131, 240 KB), `2026-b-color.webp` (1600×1058, 423 KB), `2026-c-bin.webp` (1046×1600, `portrait`, 236 KB) i `2026-d-public.webp` (1600×1200, 208 KB). Els originals es queden a `/images/` perquè els fa servir l'article.
+- **Fila 2026 de la taula «Història del concurs»**: «Edició en curs.» → resum de l'edició (vot del públic amb codi QR per primera vegada, concert de Lola & Woolfi Rhythm and Blues + Luchi) amb enllaços a l'article dels guanyadors i al del lliurament de premis. La pestanya «L'edició 2026» **no** s'ha tocat (decisió de l'usuari): encara hi diu «Edició en curs» i parla de la votació oberta.
+- **Verificació**: `hugo --minify` net; navegador real contra `hugo server` (port 1313): portada sense `.avis-concurs` ni la pestanya lateral, 0 errors de consola i 0 peticions fallides; pestanya *Guanyadors* oberta → «2026 · XXXVI edició», 4 files amb els noms correctes, 4 peus de foto i 4 imatges carregades (1600×1131, 1600×1058, 1046×1600 i 1600×1200).
+- **Nota d'URL**: l'article del lliurament de premis és amb `--` (`/2026/12/36a-edició-del-concurs-de-fotografia--lliurament-de-premis-concert.html`), perquè l'slug porta un guió llarg que Hugo normalitza; és el mateix URL que ja feia servir l'avís flotant.
+- **Pendents i suggeriments**: `gestio/RECERCA.md` encara no porta els guanyadors del 2026 a la cronologia; la pestanya «L'edició 2026» de `/concurs/` continua en present; el CSS `.avis-concurs*` queda sense ús mentre el pop-up estigui desactivat.
+- **Temps**: ~35 min, registrat a `.taques/2026-12-19.md`.
+
+---
+
 ## Sessió 2026-12-10 — Documents de l'Escola Massana, acord dels trofeus i avís del vot
 
 - **Punt de partida**: `main` al dia amb `github/main`.
