@@ -162,6 +162,37 @@ de 9 Barris Imatge
 <p>El concurs reparteix cada any els premis de les diferents categories (Color, Blanc i negre, el Premi Cordoncillo i el Premi del Públic). Aquí hi recopilem els guanyadors i, quan en tenim, les fotografies guanyadores. La llista es va completant a mesura que recuperem la documentació històrica.</p>
 
 <div class="concurs-edicio">
+<h3>2026 · XXXVI edició</h3>
+<table>
+<thead><tr><th>Categoria</th><th>Guanyador/a</th></tr></thead>
+<tbody>
+<tr><td>Premi Cordoncillo · tema «Arran de terra»</td><td>Cristian Rodríguez Fernández</td></tr>
+<tr><td>Color</td><td>Jaume Charles Bernis</td></tr>
+<tr><td>Blanc i negre</td><td>Ana Bel García Esteban</td></tr>
+<tr><td>Vot del públic</td><td>Miguel Ángel Benito García</td></tr>
+</tbody>
+</table>
+<div class="concurs-gallery">
+<figure>
+<img src="{{< rel "/images/concurs/2026-a-arran-de-terra.webp" >}}" alt="Fotografia guanyadora del Premi Cordoncillo 2026, tema «Arran de terra», de Cristian Rodríguez Fernández" loading="lazy" decoding="async">
+<figcaption>Premi Cordoncillo · «Arran de terra» — Cristian Rodríguez Fernández</figcaption>
+</figure>
+<figure>
+<img src="{{< rel "/images/concurs/2026-b-color.webp" >}}" alt="Fotografia guanyadora de la categoria Color 2026, de Jaume Charles Bernis" loading="lazy" decoding="async">
+<figcaption>Color — Jaume Charles Bernis</figcaption>
+</figure>
+<figure>
+<img src="{{< rel "/images/concurs/2026-c-bin.webp" >}}" alt="Fotografia guanyadora de la categoria Blanc i negre 2026, de Ana Bel García Esteban" class="portrait" loading="lazy" decoding="async">
+<figcaption>Blanc i negre — Ana Bel García Esteban</figcaption>
+</figure>
+<figure>
+<img src="{{< rel "/images/concurs/2026-d-public.webp" >}}" alt="Fotografia guanyadora del Vot del Públic 2026, de Miguel Ángel Benito García" loading="lazy" decoding="async">
+<figcaption>Vot del públic — Miguel Ángel Benito García</figcaption>
+</figure>
+</div>
+</div>
+
+<div class="concurs-edicio">
 <h3>2025 · XXXV edició</h3>
 <table>
 <thead><tr><th>Categoria</th><th>Guanyador/a</th></tr></thead>
@@ -323,7 +354,7 @@ de 9 Barris Imatge
 <tr><th>Any</th><th>Edició</th><th>Tema del Premi Cordoncillo</th><th>Fets destacats</th></tr>
 </thead>
 <tbody>
-<tr><td>2026</td><td>XXXVI</td><td><em>Arran de terra</em></td><td>Edició en curs.</td></tr>
+<tr><td>2026</td><td>XXXVI</td><td><em>Arran de terra</em></td><td>Vot del públic amb codi QR per primera vegada. Concert de Lola &amp; Woolfi Rhythm and Blues + Luchi. <a href="{{< rel "/2026/12/2026-12-18-lliurament-de-premis-de-la-36a-edició-del-concurs-fotogràfic-josep-antón-cordoncillo.html" >}}">Guanyadors</a> · <a href="{{< rel "/2026/12/36a-edició-del-concurs-de-fotografia--lliurament-de-premis-concert.html" >}}">Lliurament de premis i concert</a>.</td></tr>
 <tr><td>2025</td><td>XXXV</td><td>Peus</td><td>Bases digitals (JPEG ≥ 4 MB, RAW de verificació) i prohibició d'imatges generades amb IA. Actuació de cloenda de Dani Roto. <a href="{{< rel "/2025/12/35e-concurs-de-fotografia-josep-anton.html" >}}">Guanyadores</a> · <a href="{{< rel "/2025/12/1912202535-concurs-fotografia.html" >}}">Entrega de premis i exposició</a> · <a href="{{< rel "/2025/12/2025-12-19-dani-roto-posa-blues.html" >}}">Concert</a>.</td></tr>
 <tr><td>2024</td><td>XXXIV</td><td>Mirades</td><td>Concert de Jo Solana Trio; homenatge a Cordoncillo. <a href="{{< rel "/2024/12/lliurament-de-premis-del-34e-concurs.html" >}}">Lliurament de premis</a> (article del blog). Reportatge fotogràfic: <a href="https://blog.pocallum.cat/2018/12/15/lliurament-de-premis-de-la-29a-edicio-del-concurs-josep-anton-cordoncillo/">Pocallum</a>.</td></tr>
 <tr><td>2023</td><td>XXXIII</td><td>Petó</td><td>23 participants i 52 fotografies presentades. Actuació de cloenda de Sweet Marta &amp; Johnny Bigstone. <a href="{{< rel "/2023/12/de-les-fotos-presentades-la-33ena.html" >}}">Selecció de fotografies</a> · <a href="{{< rel "/2023/12/2023-12-15-concert-sweet-marta-johnny.html" >}}">Concert</a>.</td></tr>
