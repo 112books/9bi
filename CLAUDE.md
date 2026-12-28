@@ -62,7 +62,7 @@ Lloc web estàtic del **Col·lectiu 9 Barris Imatge** (Barcelona), migrat de Blo
 ## Versions (verificades)
 
 - Hugo **0.164.0 extended** (fixada a `.github/workflows/deploy.yml`)
-- Sveltia CMS **0.217.0** (autoallotjat a `static/admin/sveltia-cms.js`)
+- Sveltia CMS **5.26.1** (autoallotjat a `static/admin/sveltia-cms.js`, amb els `chunks/` al costat). El bundle, els chunks i l'`index.html` els governa el repo `112books/sveltia-catala` (privat) i es reparteixen amb `./scripts/rollout.sh`; aquí no es toquen a mà.
 
 ## Configuració (`hugo.toml`)
 
