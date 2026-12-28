@@ -5,6 +5,11 @@
   <meta name="robots" content="noindex" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>9 Barris Imatge · Gestor de continguts</title>
+  <!-- Política de seguretat: aquesta pàgina només pot carregar el bundle i els chunks
+       locals, més el que Sveltia demana de fora (unpkg: els locals de la interfície;
+       jsdelivr: les fonts; api.github.com i githubstatus: l'estat del servei). Si es
+       retalla, la interfície caurà a l'anglès o no arrencarà. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' data: https://cdn.jsdelivr.net; img-src 'self' data: blob: https:; media-src 'self' blob:; connect-src 'self' blob: data: https://unpkg.com https://cdn.jsdelivr.net https://api.github.com https://github.com https://www.githubstatus.com; frame-src 'self' blob: https://github.com; worker-src 'self' blob:; manifest-src blob:; object-src 'none'; base-uri 'self'; form-action 'self' https://github.com" />
   <style>
     :root {
       --cms-theme: rgb(29, 30, 32);
