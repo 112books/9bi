@@ -41,3 +41,6 @@ __pycache__/
 credentials*.json
 # Comentaris pendents del mòdul formularis (si s'executa en local)
 /modules/formularis/comentaris/
+
+# Copies de seguretat dels scripts del CMS (rollout.sh, sync.sh)
+*.bak-*
