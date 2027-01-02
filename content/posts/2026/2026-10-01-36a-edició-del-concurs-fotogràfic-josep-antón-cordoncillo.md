@@ -9,7 +9,7 @@ cover:
   alt: ''
 header_image: ''
 header_image_alt: ''
-pinned: false
+pinned: true
 album_url: ''
 videos: []
 tags:
@@ -28,6 +28,7 @@ tags:
   - nou barris
 seoTitle: 36è Concurs Fotogràfic Cordoncillo 2026 | 9 Barris Imatge
 description: 36è Concurs Fotogràfic Josep Antón Cordoncillo. Presenta les teves fotos fins al 20/11/2026. Bases, categories i premis a 9barrisimatge.org/concurs.
+weight: -1
 ---
 
 Un any més, i ja en van trenta-sis, [**9 Barris Imatge**](https://9barrisimatge.org/) convoca el Concurs Fotogràfic Josep Antón Cordoncillo, organitzat conjuntament amb el **Casal de Barri de Prosperitat**.
