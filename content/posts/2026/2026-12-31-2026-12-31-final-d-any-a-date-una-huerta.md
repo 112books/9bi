@@ -5,7 +5,7 @@ year: '2026'
 slug: 2026-12-31-final-d-any-a-date-una-huerta
 author: Joan "Linux" Martínez i Serres
 cover:
-  image: /images/DSCF0239.jpg
+  image: /images/covers/d3edb813e8bc3965.webp
   alt: Un moment de la despedida del 2026 a "Date una Huerta", el hort okupat de la Prosperitat
 header_image: ''
 header_image_alt: ''
