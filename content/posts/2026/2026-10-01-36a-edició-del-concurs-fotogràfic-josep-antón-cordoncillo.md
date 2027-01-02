@@ -3,14 +3,15 @@ title: 36a Edició del Concurs Fotogràfic Josep Antón Cordoncillo
 date: 2026-10-01T09:21:00
 year: '2026'
 slug: 36a-edició-del-concurs-fotogràfic-josep-antón-cordoncillo
-seoTitle: 36è Concurs Fotogràfic Cordoncillo 2026 | 9 Barris Imatge
 author: Joan "Linux" Martínez i Serres
 cover:
-  image: /images/covers/cordoncillo-36.webp
-  alt: Logotip de 9 Barris Imatge
-pinned: true
-weight: -1
+  image: /images/cordoncillo-36.png
+  alt: ''
+header_image: ''
+header_image_alt: ''
+pinned: false
 album_url: ''
+videos: []
 tags:
   - 9 Barris Imatge
   - Concurs Fotogràfic
@@ -25,6 +26,7 @@ tags:
   - exposició
   - bases del concurs
   - nou barris
+seoTitle: 36è Concurs Fotogràfic Cordoncillo 2026 | 9 Barris Imatge
 description: 36è Concurs Fotogràfic Josep Antón Cordoncillo. Presenta les teves fotos fins al 20/11/2026. Bases, categories i premis a 9barrisimatge.org/concurs.
 ---
 
@@ -36,8 +38,6 @@ L’objectiu continua sent el mateix: **promoure la mirada fotogràfica sobre e
 
 ## Dates clau
 
-|  |  |
-| --- | --- |
 | **25 de setembre de 2026** | Inici del concurs |
 | **20 de novembre de 2026** | Data límit de presentació |
 | **1 de desembre de 2026** | Inici de l’exposició |
