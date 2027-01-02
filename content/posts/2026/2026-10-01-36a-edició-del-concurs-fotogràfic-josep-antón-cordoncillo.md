@@ -9,7 +9,7 @@ cover:
   alt: ''
 header_image: ''
 header_image_alt: ''
-pinned: false
+pinned: 'no'
 album_url: ''
 videos: []
 tags:

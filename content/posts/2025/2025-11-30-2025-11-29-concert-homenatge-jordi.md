@@ -9,7 +9,7 @@ cover:
   alt: ''
 header_image: /images/IMG_3074.jpg
 header_image_alt: ''
-pinned: false
+pinned: 'no'
 album_url: ''
 videos: []
 tags:

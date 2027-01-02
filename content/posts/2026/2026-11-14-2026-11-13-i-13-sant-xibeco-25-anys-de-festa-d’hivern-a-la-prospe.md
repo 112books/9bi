@@ -9,7 +9,7 @@ cover:
   alt: Un «costalero» patint de valent mentre carrega el Sant Xibeco.
 header_image: /images/DSCF9362.jpg
 header_image_alt: MOment del "pasabares" dins les festes d'hivern de Sant Xibeco al barri de la Prosperitat (nou barris)
-pinned: false
+pinned: 'no'
 album_url: https://photos.app.goo.gl/JPm3GNhkBsngezCV9
 videos: []
 tags:

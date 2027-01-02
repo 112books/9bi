@@ -1,7 +1,7 @@
 {{- define "main" }}
 {{- $sections := site.Params.mainSections -}}
 {{- $pages := where site.RegularPages "Section" "in" $sections -}}
-{{- /* Els articles destacats («pinned: true», que el CMS desa com a weight -1) surten els primers: Hugo ordena per weight abans que per data. La resta manté l'ordre per data. */ -}}
+{{- /* Els articles destacats (selector «Destacar a la portada» = Sí al CMS, que desa pinned: si i weight -1) surten els primers: Hugo ordena per weight abans que per data. La resta manté l'ordre per data. */ -}}
 {{- $size := .Paginate $pages }}
 {{- with site.Params.homeInfoParams }}
 <header class="site-intro">

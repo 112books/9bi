@@ -142,11 +142,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -300,11 +311,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -458,11 +480,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -616,11 +649,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -774,11 +818,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -932,11 +987,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -1090,11 +1156,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -1248,11 +1325,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -1406,11 +1494,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -1564,11 +1663,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -1722,11 +1832,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -1880,11 +2001,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -2038,11 +2170,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -2196,11 +2339,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -2354,11 +2508,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -2512,11 +2677,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -2670,11 +2846,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -2828,11 +3015,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",
@@ -2986,11 +3184,22 @@
      "hint": "Descripció curta de la foto de capçal. Si el deixes buit, s'usa el títol de l'article."
     },
     {
-     "label": "Destaca'l al capdamunt de la portada",
+     "label": "Destacar a la portada",
      "name": "pinned",
-     "widget": "boolean",
+     "widget": "select",
+     "options": [
+      {
+       "label": "No",
+       "value": "no"
+      },
+      {
+       "label": "Sí",
+       "value": "si"
+      }
+     ],
+     "default": "no",
      "required": false,
-     "hint": "Marca-ho perquè aquest article surti el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan ja no ho sigui."
+     "hint": "Si tries «Sí», l'article surt el primer al mosaic de la portada. Els altres continuen ordenats per data. Només afecta la portada."
     },
     {
      "label": "Enllaç a l'àlbum de fotos",

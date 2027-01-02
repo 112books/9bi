@@ -9,7 +9,7 @@ cover:
   alt: En Guillem que per una nit va estar a la bateria en lloc de cap tècnic del Casal de barri de Prosperitat
 header_image: /images/DSCF9875.jpg
 header_image_alt: Un moment de l'actuació d'Eskamot al Casal de barri de Prosperitat
-pinned: false
+pinned: 'no'
 album_url: https://photos.app.goo.gl/sYiwY5jL1uGGJXNc6
 videos: []
 tags:

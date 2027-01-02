@@ -9,7 +9,7 @@ cover:
   alt: Els guanyadors de la 36a edició del Concurs Fotogràfic Josep Antón Cordoncillo
 header_image: /images/DSCF0139.jpg
 header_image_alt: Lola & Wolfi Rhythm and Blues + Luichi a l'actuació per la 36a edició del Concurs Fotogràfic Josep Antón Cordoncillo
-pinned: false
+pinned: 'no'
 album_url: https://photos.app.goo.gl/9fDLo4Vv5qvxiqvP9
 videos: []
 tags:

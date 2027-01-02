@@ -9,7 +9,7 @@ cover:
   alt: ''
 header_image: ''
 header_image_alt: Joni D. en un moment de la presentació del seu darrer llibre a Date una Huerta del barri de la Prosperitat
-pinned: false
+pinned: 'no'
 album_url: https://blog.pocallum.cat/2026/11/15/2026-11-15-presentacio%CC%81-del-llibre-ella-tamb%C3%A9-hi-era-de-joni-d./
 videos: []
 tags:

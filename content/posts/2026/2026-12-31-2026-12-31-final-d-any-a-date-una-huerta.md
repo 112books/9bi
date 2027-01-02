@@ -9,7 +9,7 @@ cover:
   alt: Un moment de la despedida del 2026 a "Date una Huerta", el hort okupat de la Prosperitat
 header_image: ''
 header_image_alt: ''
-pinned: false
+pinned: 'no'
 album_url: https://photos.app.goo.gl/SnNTRQeajMX8aWVk6
 videos: []
 tags:

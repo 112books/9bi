@@ -34,7 +34,7 @@ La fitxa de l'article té aquests camps, **en aquest mateix ordre**. A cada fila
 | **Text alternatiu (ALT)** | Dins de «Fotografia principal»: descripció curta del que es veu a la foto. La fan servir els lectors de pantalla i els cercadors. Si el deixes buit, s'usa el títol. |
 | **Foto de capçal de l'article (opcional)** | Una foto gran a tot l'ample, just sota el títol de l'article. No és la foto de portada: si la deixes buida, l'article simplement no en mostra cap. Si hi poses la mateixa foto que a «Fotografia principal», la veuràs **dues vegades**. |
 | **Text alternatiu de la foto de capçal (ALT)** | La descripció de la foto de capçal, per als lectors de pantalla i els cercadors. Si el deixes buit, s'usa el títol. |
-| **Destaca'l al capdamunt de la portada** | Marca-ho només si l'article ha de sortir el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Desmarca-ho quan deixi de ser-ho. |
+| **Destacar a la portada** | Un selector **Sí / No** (per defecte, **No**). Tria **Sí** només si l'article ha de sortir el primer al mosaic de la portada (per exemple, el concurs mentre és vigent). Torna'l a posar en **No** quan deixi de ser-ho. |
 | **Enllaç a l'àlbum de fotos** | L'enllaç públic de l'àlbum sencer (vegeu les guies de cada plataforma). És el que fa aparèixer el botó «Veure tot l'àlbum de fotos» al final de l'article. |
 | **Vídeos (YouTube o Vimeo)** | Un enllaç per línia. Els reproductors surten al final de l'article, en el mateix ordre. |
 | **Paraules clau (tags)** | Temes que ajuden a trobar l'article, p. ex. `prospebeach`, `festa major`, `música en viu`. Cada etiqueta té la seva pàgina i alimenta el núvol d'etiquetes. |
@@ -88,11 +88,11 @@ El camp **«Foto de capçal de l'article»** mostra una foto gran, a tot l'ample
 
 ### Destacar un article al capdamunt de la portada
 
-La casella **«Destaca'l al capdamunt de la portada»** fa que l'article surti el primer al mosaic de la portada, per davant dels més recents. La resta d'articles continuen ordenats per data.
+El selector **«Destacar a la portada»** (amb les opcions **Sí** i **No**; per defecte, **No**) fa que l'article surti el primer al mosaic de la portada, per davant dels més recents. La resta d'articles continuen ordenats per data.
 {.guide-note}
 
 - Serveix per a casos puntuals: el concurs mentre el període de presentació és obert, una convocatòria, un avís important.
-- Quan deixi de ser vigent, edita l'article i desmarca la casella.
+- Quan deixi de ser vigent, edita l'article i posa el selector en **No**.
 - Només afecta la portada: l'arxiu, les etiquetes i les llistes per autor continuen ordenades per data.
 - Si hi ha més d'un article destacat, surten tots davant la resta, ordenats per data entre ells.
 
@@ -146,5 +146,5 @@ La portada és un mosaic que carrega moltes fotos alhora, així que la imatge qu
 - **La foto no es veu**: revisa que s'hagi pujat bé al gestor (bàsicament per files, el camp de la imatge).
 - **L'àlbum no s'obre**: l'enllaç ha de ser *públic* (compartit), no només visible per a tu.
 - **El text surt tot junt**: recorda separar els paràgrafs amb una línia en blanc.
-- **L'article no surt el primer a la portada**: revisa que hagis marcat «Destaca'l al capdamunt de la portada» i que hagis desat (triga uns 2–3 minuts a reconstruir-se el web).
+- **L'article no surt el primer a la portada**: revisa que el selector «Destacar a la portada» estigui en **Sí** i que hagis desat (triga uns 2–3 minuts a reconstruir-se el web).
 - **L'enllaç antic ja no funciona**: algú ha canviat «Adreça web de l'article». Torna a posar-hi el valor anterior; no hi ha redireccions.

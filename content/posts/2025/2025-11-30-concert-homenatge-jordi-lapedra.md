@@ -9,7 +9,7 @@ cover:
   alt: ''
 header_image: /images/covers/93d4203f9de844c6.webp
 header_image_alt: ''
-pinned: false
+pinned: 'no'
 album_url: https://photos.app.goo.gl/jcpMsx15ytv3wPrb8
 videos: []
 tags:

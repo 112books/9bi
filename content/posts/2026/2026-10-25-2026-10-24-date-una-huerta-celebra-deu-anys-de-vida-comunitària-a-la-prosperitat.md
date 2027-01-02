@@ -9,7 +9,7 @@ cover:
   alt: Jenny i Bicicleto, dos usuaris habituals de Date una Huerta, durant la festa de celebració dels deu anys d’aquest espai comunitari autogestionat al barri de la Prosperitat, Barcelona.
 header_image: ''
 header_image_alt: Jenny i Bicicleto, dos usuaris habituals de Date una Huerta, durant la festa de celebració dels deu anys d’aquest espai comunitari autogestionat al barri de la Prosperitat, Barcelona.
-pinned: false
+pinned: 'no'
 album_url: https://photos.app.goo.gl/bhE3JxhcFe4QL7AD9
 videos: []
 tags:

@@ -9,7 +9,7 @@ cover:
   alt: Cartell dissenyat pel Casal de Barri de Prosperitat per anunciar l’acte de lliurament de premis.
 header_image: /images/2026-10-12 - LeicaM4-2 - AdoxScala50 - Wolfi-i-Lola - 0019.jpg
 header_image_alt: Cartell dissenyat pel Casal de Barri de Prosperitat per anunciar l’acte de lliurament de premis.
-pinned: false
+pinned: 'no'
 album_url: ''
 videos: []
 tags:

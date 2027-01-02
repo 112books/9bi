@@ -9,7 +9,7 @@ cover:
   alt: El capgròs d’en Rafa
 header_image: ''
 header_image_alt: El Capgròs d'en Rafa
-pinned: false
+pinned: 'no'
 album_url: https://www.amazon.es/photos/share/gPhNtKk8ngzp34V1SEm2xI7UIxI3VIdDLmNZMHB9QdR
 videos: []
 tags:

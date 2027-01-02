@@ -9,7 +9,7 @@ cover:
   alt: ''
 header_image: /images/DSCF8734.jpg
 header_image_alt: Les Elektra, jove banda del barri
-pinned: false
+pinned: 'no'
 album_url: https://blog.pocallum.cat/2026/11/07/2026-11-06-elektra-i-hekate-heads-nit-de-punk-rock-a-la-prosperitat/
 videos: []
 tags: []
