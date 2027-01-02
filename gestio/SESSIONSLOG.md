@@ -3,6 +3,24 @@
 Notes detallades de les sessions de treball, des del 2026-09-17.
 Per a l'estat actual i la configuració del projecte, vegeu [`CLAUDE.md`](../CLAUDE.md).
 
+## Sessió 2027-01-02 — El destacat a la portada passa a ser un selector Sí/No
+
+- **Petició de l'usuari**: «el selector de destacat a portada ha de ser sí o no, per defecte NO, però és que no és intuïtiu ni clar com està ara»; tot seguit, «ara hi ha l'article 36a Edició del Concurs Fotogràfic Josep Antón Cordoncillo destacat i no sé com treure'l».
+- **Punt de partida**: `main` 5 commits enrere de `github/main`; 3.026 posts; el camp `pinned` era una casella (`widget: boolean`) amb l'etiqueta llarga «Destaca'l al capdamunt de la portada» a les 19 col·leccions d'articles; l'únic destacat era el del 36è Concurs (`pinned: true` + `weight: -1`) i 14 posts tenien `pinned: false`.
+- **Decisió de l'usuari** (aprovada explícitament): el camp passa a `widget: select` amb l'etiqueta **«Destacar a la portada»**, opcions **No** (valor `no`, `default: "no"`) i **Sí** (valor `si`), i un `hint` curt.
+- **`static/admin/config.yml`** (19 col·leccions d'articles) i **`static/admin/config.json`** regenerat amb `scripts/cms_config_json.py`.
+- **Hook `preSave`** (`static/admin/index.html`): `si`/`sí`/`true`/`1` → `weight: -1`; qualsevol altre valor o l'absència → esborra el `weight`; el camp `pinned` es normalitza a `si`/`no` en desar. El `weight` continua sent el que ordena (Hugo ordena per pes abans que per data).
+- **Contingut**: 14 posts passats de `pinned: false` a `pinned: 'no'` perquè el desplegable surti sempre amb valor.
+- **Documentació**: `content/guia/publicar-article.md` (taula de camps, secció «Destacar un article al capdamunt de la portada» i resolució de problemes), `CLAUDE.md` (dues mencions) i el comentari de `layouts/index.html`: «casella» → «selector Sí/No».
+- **El 36è Concurs**: el va desmarcar l'usuari des del gestor mentre es feia el canvi. El rebase va donar conflicte al post (el CMS havia desat `pinned: false`, sense `weight` i amb la coberta en miniatura WebP): es queda la versió de `github/main` i el commit propi que el treia de destacat es descarta (ja no calia).
+- **Verificació**: `hugo --minify` amb Hugo 0.168 net (el `hugo` local 0.173.0 trenca per deprecacions de plantilles, anotat com a T-38); portada generada amb `/2026/12/2026-12-31-final-d-any-a-date-una-huerta.html` com a primera targeta; push `4d5bace68c..659b309509` i desplegament verd; en viu, `https://9barrisimatge.org/admin/config.yml` ja serveix el selector i la portada no s'obre amb el Concurs.
+- **Nota per a l'usuari**: cal recarregar el gestor perquè agafi la configuració nova; per treure un destacat, el selector a **No** i desar.
+- **Pendent anotat**: T-38 (build local amb Hugo 0.173).
+- **Temps**: ~26 min, registrat a `.taques/2027-01-02.md`.
+- **Commit**: `659b309509`.
+
+---
+
 ## Sessió 2026-12-19 (v2) — Pendents resolts, guanyadors per defecte i avís de l'edició 2027
 
 - **Petició de l'usuari**: «fes els pendents» i, a `/concurs/`, que els guanyadors surtin directament i fer constar que aviat es prepararà l'edició 2027.
