@@ -5,7 +5,7 @@ year: '2026'
 slug: 36a-edició-del-concurs-fotogràfic-josep-antón-cordoncillo
 author: Joan "Linux" Martínez i Serres
 cover:
-  image: /images/cordoncillo-36.png
+  image: /images/covers/5514dd415b0d7752.webp
   alt: ''
 header_image: ''
 header_image_alt: ''
